@@ -4,6 +4,8 @@ This is a procedure for a coding agent setting up an unattended WeatherStar disp
 
 The app itself is the normal Node server (`node index.js`, port 8080). Docker is the same image upstream builds. The satellite fetcher and the optional broadcast pipeline run on the host, next to the container, because they need Python imaging libraries, the Pi's display, and the Pi's hardware H.264 encoder.
 
+The redacted files that rebuild the running Pi, minus personal and login details, are in `deploy/pi/`. [RECON.md](RECON.md) maps every file to its install path and the order to apply them. `deploy/pi/render.sh` fills the placeholders from an uncommitted `pi.env`. `<WEATHERSTAR_DIR>/music/lan-holiday-permanent-rotation.txt` is mentioned in notes but was not on the Pi, so it is not in this tree; treat it as optional and do not invent it. The compose file bind-mounts whole directories onto the Spanish container, so `<WEATHERSTAR_DIR>/intl-es/app-es/` needs the full upstream `server/scripts`, `views`, `server/fonts` and `server/styles` trees, with the Spanish edition overlaid, not only the files that differ. Generate the `-v2` fonts locally with `font-build/build_v2.py`; do not commit them.
+
 ## 1. WeatherStar in Docker
 
 On the Pi, clone this repository to a directory you choose. Call that directory `<WEATHERSTAR_DIR>` below.

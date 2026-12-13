@@ -6,7 +6,7 @@ import { getWeatherIconFromIconLink } from './icons.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
-import { localizeCondition } from './i18n/index.mjs';
+import { localizeCondition, t } from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -50,15 +50,15 @@ class CurrentWeather extends WeatherDisplay {
 			location: this.data.city,
 			humidity: `${this.data.Humidity}%`,
 			dewpoint: this.data.DewPoint + String.fromCharCode(176),
-			ceiling: (this.data.Ceiling === 0 ? 'Unlimited' : this.data.Ceiling + this.data.CeilingUnit),
+			ceiling: (this.data.Ceiling === 0 ? t('Unlimited') : this.data.Ceiling + this.data.CeilingUnit),
 			visibility: this.data.Visibility + this.data.VisibilityUnit,
 			pressure: `${this.data.Pressure}${this.data.PressureUnit}${pressureArrow}`,
-			cloud: this.data.CloudCover ? `${this.data.CloudCover}%` : 'N/A',
-			uv: this.data.UV ? this.data.UV : 'N/A',
+			cloud: this.data.CloudCover ? `${this.data.CloudCover}%` : t('N/A'),
+			uv: this.data.UV ? this.data.UV : t('N/A'),
 			icon: { type: 'img', src: iconImage },
 		};
 
-		if (this.data.WindGust) fill['wind-gusts'] = `Gusts to ${this.data.WindGust}`;
+		if (this.data.WindGust) fill['wind-gusts'] = `${t('Gusts to')} ${this.data.WindGust}`;
 
 		const area = this.elem.querySelector('.main');
 

@@ -1,0 +1,4 @@
+pi.env
+stream.env
+*.key
+.youtube-stream-key

@@ -1,0 +1,13 @@
+# weather.local -> WeatherStar Channels picker (container weatherstar-channels, port 8095)
+# Install like broadcast-local (sites-available + sites-enabled symlink, nginx -t, reload).
+server {
+    listen 80;
+    server_name weather.local;
+
+    location / {
+        proxy_pass http://127.0.0.1:8095;
+        proxy_set_header Host $host;
+        proxy_buffering off;
+        proxy_read_timeout 1h;
+    }
+}

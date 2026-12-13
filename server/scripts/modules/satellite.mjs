@@ -8,7 +8,7 @@ import { registerDisplay } from './navigation.mjs';
 import { DateTime } from '../vendor/auto/luxon.mjs';
 import { getConditionText } from './utils/weather.mjs';
 import { getWeatherIconFromIconLink } from './icons.mjs';
-import { t } from './i18n/index.mjs';
+import { t, getLanguage, formatClock } from './i18n/index.mjs';
 
 class Satellite extends WeatherDisplay {
 	static frameCount = 12;
@@ -99,7 +99,9 @@ class Satellite extends WeatherDisplay {
 		const timeElem = this.elem.querySelector('.sat-info .time');
 		if (timeElem && frame?.time) {
 			const frameTime = DateTime.fromSeconds(frame.time).setZone(this.weatherParameters?.timeZone || 'UTC');
-			timeElem.innerHTML = `${t('PAST')}: ${frameTime.toLocaleString(DateTime.TIME_SIMPLE)}`;
+			const clock = formatClock(frameTime, false) || frameTime.toLocaleString(DateTime.TIME_SIMPLE);
+			const suffix = getLanguage() === 'es' ? ' HS' : '';
+			timeElem.innerHTML = `${t('PAST')}: ${clock}${suffix}`;
 		}
 	}
 
@@ -107,8 +109,8 @@ class Satellite extends WeatherDisplay {
 		const top = this.elem.querySelector('.title.dual .top');
 		const bottom = this.elem.querySelector('.title.dual .bottom');
 		const product = this.elem.querySelector('.sat-header');
-		if (top) top.textContent = t('Regional');
-		if (bottom) bottom.textContent = t('Satellite');
+		if (top) top.textContent = t('title.sat.top');
+		if (bottom) bottom.textContent = t('title.sat.bottom');
 		if (product) product.textContent = this.productLabel;
 	}
 

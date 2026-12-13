@@ -10,7 +10,7 @@ import { registerDisplay } from './navigation.mjs';
 import { loadCityLists, displayName } from './utils/cities.mjs';
 import fetchForecastBatch from './utils/openmeteo-batch.mjs';
 import ConversionHelpers from './utils/conversionHelpers.mjs';
-import { t, weekdayLong } from './i18n/index.mjs';
+import { t, travelForLine } from './i18n/index.mjs';
 
 const buildTiming = (count) => {
 	const pagesFloat = count / 4;
@@ -95,8 +95,11 @@ class TravelForecast extends WeatherDisplay {
 
 	async drawCanvas() {
 		super.drawCanvas();
+		const top = this.elem.querySelector('.header .title.dual .top');
 		const bottom = this.elem.querySelector('.header .title.dual .bottom');
-		if (bottom) bottom.innerHTML = `${t('For')} ${travelDayName(this.data)}`;
+		const day = travelDay(this.data);
+		if (top) top.innerHTML = t('Travel Forecast');
+		if (bottom && day) bottom.innerHTML = travelForLine(day);
 		this.finishDraw();
 	}
 
@@ -143,11 +146,10 @@ const rowFromForecast = (city, forecast) => {
 	};
 };
 
-const travelDayName = (cities) => {
+const travelDay = (cities) => {
 	const city = cities.find((row) => row && !row.error && row.timeZone);
-	if (!city) return '';
-	const day = DateTime.now().setZone(city.timeZone).plus({ days: city.today ? 0 : 1 });
-	return weekdayLong(day);
+	if (!city) return null;
+	return DateTime.now().setZone(city.timeZone).plus({ days: city.today ? 0 : 1 });
 };
 
 registerDisplay(new TravelForecast(5, 'travel', false));

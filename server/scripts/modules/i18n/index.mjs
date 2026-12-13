@@ -20,6 +20,10 @@ const EN_KEYS = {
 	'title.hourly.bottom': 'Forecast',
 	'travel.low': 'LOW',
 	'travel.high': 'HIGH',
+	'title.sat.top': 'Regional',
+	'title.sat.bottom': 'Satellite',
+	'title.radar.top': 'Local',
+	'title.radar.bottom': 'Radar',
 };
 
 const SUPPORTED = ['en', 'es'];
@@ -88,14 +92,39 @@ const formatHeaderDate = (now) => {
 };
 
 const formatMonthDay = (dt) => {
-	if (language === 'es') return `${dt.day} ${MON3[dt.month - 1]}`;
+	// Spanish order: day, then month. 14/12 rather than Dec 14.
+	if (language === 'es') return dt.toFormat('d/L');
 	return dt.toLocaleString({ month: 'short', day: 'numeric' });
+};
+
+const weekdayShort = (dt) => {
+	if (language === 'es') return DAY3[luxDay(dt)];
+	return dt.setLocale('en-US').toLocaleString({ weekday: 'short' });
+};
+
+// Header clock. Spanish uses 24-hour figures from the zone, not the browser's AM/PM.
+const formatClock = (dt, withSeconds = true) => {
+	if (language !== 'es') return null;
+	return dt.toFormat(withSeconds ? 'HH:mm:ss' : 'HH:mm');
+};
+
+const travelForLine = (dt) => {
+	if (language === 'es') return `para el ${DAYS[luxDay(dt)].toLowerCase()}`;
+	return `For ${dt.setLocale('en-US').toLocaleString({ weekday: 'long' })}`;
 };
 
 const applyStatic = (root = document) => {
 	root.querySelectorAll('[data-i18n]').forEach((el) => {
 		const key = el.getAttribute('data-i18n');
 		if (key) el.textContent = t(key);
+	});
+	root.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+		const key = el.getAttribute('data-i18n-placeholder');
+		if (key) el.placeholder = t(key);
+	});
+	root.querySelectorAll('[data-i18n-title]').forEach((el) => {
+		const key = el.getAttribute('data-i18n-title');
+		if (key) el.title = t(key);
 	});
 };
 
@@ -128,6 +157,9 @@ export {
 	formatHourLabel,
 	formatHeaderDate,
 	formatMonthDay,
+	weekdayShort,
+	formatClock,
+	travelForLine,
 	applyStatic,
 	SUPPORTED,
 };

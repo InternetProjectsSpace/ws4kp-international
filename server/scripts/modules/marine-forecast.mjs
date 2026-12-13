@@ -120,7 +120,7 @@ class MarineForecast extends WeatherDisplay {
 		const advisoryText = isAfterFivePM ? getMarineAdvisory(this.marineData[1], this.data.windSpeed) : getMarineAdvisory(this.marineData[0], this.data.windSpeed);
 
 		const advisoryFill = {
-			message: t(advisoryText),
+			message: advisoryText,
 		};
 
 		// create each day template

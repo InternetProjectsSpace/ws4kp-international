@@ -1,4 +1,4 @@
-import { getLanguage } from '../i18n/index.mjs';
+import { getLanguage, t } from '../i18n/index.mjs';
 import { COMPASS } from './es.mjs';
 
 // wind direction
@@ -83,6 +83,9 @@ function getMarineAdvisory(periodMarineData, dailyWindMinMaxInKnots) {
 		advisory = sanitizedAdvisory;
 	}
 
+	['Small Craft Advisory', 'Rough Seas Advisory', 'Hazardous Seas Warning', 'Rough Surf Advisory', ' (Wind)', ' (Gale)', ' (Storm)'].forEach((phrase) => {
+		if (advisory.includes(phrase)) advisory = advisory.replace(phrase, t(phrase));
+	});
 	return advisory.toUpperCase();
 }
 

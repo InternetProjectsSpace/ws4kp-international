@@ -1,0 +1,6 @@
+# WeatherStar host cron (install with: crontab -l | cat - <WEATHERSTAR_DIR>/rendered/weatherstar.crontab | crontab - )
+# GOES-19 satellite frame fetcher/renderer for the "Regional Satellite" screen. Every 2 minutes; flock + timeout stop overlapping runs.
+# Output goes to intl-es/app-es/server/scripts/goes-ssa/ (bind-mounted read-only into BOTH BA containers by docker-compose).
+*/2 * * * * /usr/bin/flock -n /tmp/goes-ssa.lock /usr/bin/timeout 600 /usr/bin/python3 <WEATHERSTAR_DIR>/intl-es/goes-ssa-fetch.py >><WEATHERSTAR_DIR>/intl-es/goes-ssa.log 2>&1
+# Also once after boot (waits 60 s for the network).
+@reboot sleep 60; /usr/bin/flock -n /tmp/goes-ssa.lock /usr/bin/python3 <WEATHERSTAR_DIR>/intl-es/goes-ssa-fetch.py >><WEATHERSTAR_DIR>/intl-es/goes-ssa.log 2>&1

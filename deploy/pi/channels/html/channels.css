@@ -1,0 +1,83 @@
+@font-face { font-family: Star4000; src: url("ws-fl/fonts/Star4000.woff") format("woff"); }
+/* 2026-12-11 esfont: Star4000-v2 Spanish (accented) font from :8096, used only for the Espanol chooser label */
+@font-face { font-family: Star4000ES; src: url("ws-es/fonts/Star4000-v2.woff2?v=es2") format("woff2"); }
+@font-face { font-family: Star4000L; src: url("ws-fl/fonts/Star4000 Large.woff") format("woff"); }
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+/* Vertical sizing unit for the menu: 1% of the viewport height, but never more than the height a
+   390x664 phone has at this width (1.7vw). On tall narrow phones (iPhone with the large-viewport vh,
+   390x844) this keeps the type and spacing at the size that looked good, so the title stays on two
+   lines and the whole menu fits. Landscape / TV (1920x1080): 1.7vw is far bigger than 1vh, so --u = 1vh
+   and nothing changes there. */
+:root { --u: 1vh; --u: min(1svh, 1.7vw); }
+body { font-family: Star4000, "Arial Narrow", sans-serif; color: #fff; }
+.screen { display: none; position: fixed; inset: 0; }
+.screen.active { display: block; }
+
+#menu { background: linear-gradient(180deg, #1b1464 0%, #24339a 45%, #c55a11 100%); }
+/* Flex + auto margins: centered while it fits; if the menu is ever taller than the visible area it
+   starts at the top (and can scroll) instead of being cut off at the top like translate(-50%,-50%). */
+#menu.screen.active { display: flex; flex-direction: column; align-items: center; overflow-x: hidden; overflow-y: auto; }
+.menu-box { position: relative; margin: auto 0; flex: 0 0 auto;
+  width: min(78vw, 1300px); text-align: center; }
+h1 { font-family: Star4000L, Star4000, sans-serif; font-weight: normal; font-size: calc(5.2 * var(--u)); margin: 0 0 calc(6 * var(--u));
+  color: #ffd200; text-shadow: calc(0.35 * var(--u)) calc(0.35 * var(--u)) 0 #000; letter-spacing: calc(0.1 * var(--u)); }
+h1 .the, h1 .ch { color: #fff; }
+#menu nav { display: flex; flex-direction: column; gap: calc(3.5 * var(--u)); }
+.pick { display: block; width: 100%; padding: calc(3.2 * var(--u)) calc(4 * var(--u)); border: calc(0.5 * var(--u)) solid #8fa6ff; border-radius: calc(1.2 * var(--u));
+  background: linear-gradient(180deg, #2a3fb8, #10207a); color: #fff; font: inherit; cursor: pointer;
+  text-shadow: calc(0.3 * var(--u)) calc(0.3 * var(--u)) 0 #000; box-shadow: 0 calc(1 * var(--u)) calc(2.5 * var(--u)) rgba(0,0,0,.45); transition: transform .12s, background .12s; outline: none; }
+.pick .t { display: block; font-size: calc(4.6 * var(--u)); }
+.pick .s { display: block; font-size: calc(2.4 * var(--u)); color: #c9d4ff; margin-top: calc(1.2 * var(--u)); }
+/* Highlight follows focus only. The mouse moves focus to the option under it (mouseenter in
+   channels.js), so exactly one option is ever highlighted, for mouse, touch, keyboard and D-pad. */
+.pick:focus { transform: scale(1.04); border-color: #ffd200;
+  background: linear-gradient(180deg, #e07b17, #a8480a);
+  box-shadow: 0 0 0 calc(0.6 * var(--u)) rgba(255, 210, 0, .55), 0 calc(1 * var(--u)) calc(2.5 * var(--u)) rgba(0,0,0,.45); }
+.pick:focus .s { color: #fff3c4; }
+.hint { margin-top: calc(5 * var(--u)); font-size: calc(2.3 * var(--u)); color: #e8ecff; text-shadow: calc(0.25 * var(--u)) calc(0.25 * var(--u)) 0 #000; }
+.np { min-height: calc(3 * var(--u)); font-size: calc(2.1 * var(--u)); color: #ffd200; text-shadow: calc(0.25 * var(--u)) calc(0.25 * var(--u)) 0 #000; }
+
+#channel { background: #000; cursor: none; }
+.slot { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0;
+  transition: opacity 1.2s ease; pointer-events: none; background: #000; }
+.slot.on { opacity: 1; }
+.caption { position: absolute; left: 50%; bottom: 3vh; transform: translateX(-50%); padding: 1vh 3vh;
+  background: rgba(16, 32, 122, .85); border: 0.3vh solid #ffd200; border-radius: 0.8vh; font-size: 3vh;
+  color: #fff; text-shadow: 0.25vh 0.25vh 0 #000; opacity: 0; transition: opacity .6s; pointer-events: none; }
+.caption.show { opacity: 1; }
+.start { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,.35); cursor: default; }
+.start[hidden] { display: none; }
+.start button { font: inherit; font-size: 4vh; padding: 3vh 6vh; border-radius: 1.2vh; border: 0.5vh solid #ffd200;
+  background: linear-gradient(180deg, #e07b17, #a8480a); color: #fff; text-shadow: 0.3vh 0.3vh 0 #000; outline: none; }
+.start button:focus { border-color: #fff; transform: scale(1.06);
+  box-shadow: 0 0 0 0.8vh #ffd200, 0 0 4vh 1vh rgba(255, 210, 0, .8); }
+
+/* Status / Recipes text links: one short line under the remote hint, in the hint's own font, size and
+   colour (#e8ecff). In the normal flow, so the menu grows downward only; the flex + auto-margin
+   centring above keeps the top of the header on screen if it ever gets taller than the visible area. */
+.links { margin: calc(1.6 * var(--u)) 0 0; font-size: calc(2.3 * var(--u)); color: #e8ecff;
+  text-shadow: calc(0.25 * var(--u)) calc(0.25 * var(--u)) 0 #000; }
+.links .lnk { color: #e8ecff; text-decoration: none; padding: calc(0.3 * var(--u)) calc(1.2 * var(--u));
+  border-radius: calc(0.6 * var(--u)); border: calc(0.3 * var(--u)) solid transparent; outline: none; }
+.links .sep { margin: 0 calc(1.2 * var(--u)); color: #e8ecff; }
+.links .lnk:focus { color: #fff; border-color: #ffd200; background: rgba(16, 32, 122, .55);
+  box-shadow: 0 0 0 calc(0.4 * var(--u)) rgba(255, 210, 0, .45); }
+/* The empty "Now playing" line under the links reserved ~3 lines of space (margins + min-height).
+   Collapse it while empty so the added Status / Recipes line doesn't push the header up; once a
+   track is playing it gets its normal spacing back. */
+.np:empty { margin: 0; min-height: 0; }
+
+/* 2026-12-10shuffle: now-playing row with previous / next song arrowheads (iPod-shuffle style) */
+.npbar { display: flex; align-items: center; justify-content: center; gap: calc(1.6 * var(--u)); margin-top: calc(1.6 * var(--u)); }
+.npbar[hidden] { display: none; }
+.npbar .np { margin: 0; min-width: 0; }
+.skip { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: calc(4.4 * var(--u)); height: calc(4.4 * var(--u));
+  padding: 0; margin: 0; background: transparent; border: calc(0.3 * var(--u)) solid transparent; border-radius: calc(0.8 * var(--u));
+  cursor: pointer; outline: none; }
+.skip svg { width: calc(2.2 * var(--u)); height: calc(3 * var(--u)); fill: #ffd200; filter: drop-shadow(calc(0.2 * var(--u)) calc(0.2 * var(--u)) 0 #000); }
+.skip:focus { border-color: #ffd200; background: rgba(16, 32, 122, .55); box-shadow: 0 0 0 calc(0.4 * var(--u)) rgba(255, 210, 0, .55); transform: scale(1.12); }
+.skip:focus svg { fill: #fff; }
+
+/* 2026-12-11 esfont */
+.pick .t.es-label { font-family: Star4000ES, Star4000, sans-serif; }

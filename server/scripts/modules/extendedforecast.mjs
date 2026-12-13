@@ -7,7 +7,9 @@ import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
 import { DateTime } from '../vendor/auto/luxon.mjs';
-import { localizeCondition, weekdayLong } from './i18n/index.mjs';
+import {
+	localizeCondition, weekdayLong, weekdayShort, getLanguage,
+} from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -96,7 +98,9 @@ const parse = (fullForecast) => {
 			text,
 			icon: getWeatherIconFromIconLink(text, fullForecast.timeZone, true),
 			date,
-			dayName: weekdayLong(DateTime.fromJSDate(date)),
+			dayName: getLanguage() === 'es'
+				? weekdayShort(DateTime.fromJSDate(date))
+				: weekdayLong(DateTime.fromJSDate(date)),
 			high: ConversionHelpers.convertTemperatureUnits(period.temperature_2m_max),
 			low: ConversionHelpers.convertTemperatureUnits(period.temperature_2m_min),
 		};

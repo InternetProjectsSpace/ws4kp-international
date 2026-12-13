@@ -9,7 +9,7 @@ import { parseQueryString } from './share.mjs';
 import settings from './settings.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
-import { t, formatHeaderDate } from './i18n/index.mjs';
+import { t, formatHeaderDate, formatClock } from './i18n/index.mjs';
 
 class WeatherDisplay {
 	constructor(navId, elemId, name, defaultEnabled) {
@@ -222,12 +222,13 @@ class WeatherDisplay {
 		// Get the current date and time.
 		const now = DateTime.local().setZone(timeZone());
 
-		const time = now.toLocaleString({
+		const spanishClock = formatClock(now, true);
+		const time = (spanishClock || now.toLocaleString({
 			hour: '2-digit',
 			minute: '2-digit',
 			second: '2-digit',
 			hourCycle: ConversionHelpers.getHoursFormat() === '12-hour' ? 'h12' : 'h23',
-		}).padStart(11, ' ');
+		})).padStart(11, ' ');
 		const date = formatHeaderDate(now);
 
 		const dateElem = this.elem.querySelector('.date-time.date');

@@ -6,6 +6,7 @@ import { locationCleanup } from './utils/string.mjs';
 import { celsiusToFahrenheit, kphToMph } from './utils/units.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
+import { t } from './i18n/index.mjs';
 
 class LatestObservations extends WeatherDisplay {
 	constructor(navId, elemId) {
@@ -85,7 +86,7 @@ class LatestObservations extends WeatherDisplay {
 			} else if (WindSpeed === 'NA') {
 				fill.wind = 'NA';
 			} else {
-				fill.wind = 'Calm';
+				fill.wind = t('Calm');
 			}
 
 			return this.fillTemplate('observation-row', fill);

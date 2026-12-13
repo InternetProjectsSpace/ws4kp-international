@@ -16,7 +16,7 @@ import { getConditionText } from './utils/weather.mjs';
 import { loadCityLists, displayName } from './utils/cities.mjs';
 import fetchForecastBatch from './utils/openmeteo-batch.mjs';
 import ConversionHelpers from './utils/conversionHelpers.mjs';
-import { t, weekdayLong } from './i18n/index.mjs';
+import { weekdayLong, getLanguage } from './i18n/index.mjs';
 
 class RegionalForecast extends WeatherDisplay {
 	constructor(navId, elemId) {
@@ -134,15 +134,16 @@ class RegionalForecast extends WeatherDisplay {
 		} = this.data;
 		const titleTop = this.elem.querySelector('.title.dual .top');
 		const titleBottom = this.elem.querySelector('.title.dual .bottom');
+		const spanish = getLanguage() === 'es';
 		if (this.screenIndex === 0) {
-			titleTop.innerHTML = t('Regional');
-			titleBottom.innerHTML = t('Observations');
+			titleTop.innerHTML = spanish ? 'Observaciones' : 'Regional';
+			titleBottom.innerHTML = spanish ? 'Regionales' : 'Observations';
 		} else {
 			const period = data[0][this.screenIndex];
 			const forecastDate = DateTime.fromISO(period.time, { setZone: true });
 			const dayName = weekdayLong(forecastDate);
-			titleTop.innerHTML = t('Forecast for');
-			titleBottom.innerHTML = period.daytime ? dayName : `${dayName} ${t('Night')}`;
+			titleTop.innerHTML = spanish ? 'Pronóstico para' : 'Forecast for';
+			titleBottom.innerHTML = period.daytime ? dayName : `${dayName} ${spanish ? 'Noche' : 'Night'}`;
 		}
 
 		const map = this.elem.querySelector('.map');

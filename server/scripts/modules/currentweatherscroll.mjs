@@ -2,7 +2,7 @@ import { elemForEach } from './utils/elem.mjs';
 import getCurrentWeather from './currentweather.mjs';
 import { currentDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
-import { t, localizeCondition } from './i18n/index.mjs';
+import { t, localizeCondition, getLanguage } from './i18n/index.mjs';
 
 // constants
 const degree = String.fromCharCode(176);
@@ -56,7 +56,7 @@ const drawScreen = async () => {
 const screens = [
 	// station name
 	(data) => {
-		let sanitizedText = 'Conditions at ';
+		let sanitizedText = getLanguage() === 'es' ? 'Condiciones en ' : 'Conditions at ';
 		// Typically an airport with "International" at the second position
 		if (data.city.split(' ').length > 2 && data.city.split(' ')[1].toLowerCase() === 'international') {
 			sanitizedText += `${data.city.split(' ')[0]} Intl. ${data.city.split(' ')[2]} `;
@@ -72,7 +72,7 @@ const screens = [
 	},
 
 	// condition
-	(data) => `${t('Condition')}: ${localizeCondition(getConditionText(data.TextConditions))}`,
+	(data) => `${getLanguage() === 'es' ? 'Estado' : 'Condition'}: ${localizeCondition(getConditionText(data.TextConditions))}`,
 
 	// temperature
 	(data) => {

@@ -4,7 +4,9 @@ import { DateTime } from '../vendor/auto/luxon.mjs';
 import STATUS from './status.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
-import { t, weekdayLong, formatMonthDay } from './i18n/index.mjs';
+import {
+	t, weekdayLong, formatMonthDay, formatClock,
+} from './i18n/index.mjs';
 
 class Almanac extends WeatherDisplay {
 	constructor(navId, elemId) {
@@ -124,10 +126,14 @@ class Almanac extends WeatherDisplay {
 		// sun and moon data
 		this.elem.querySelector('.day-1').innerHTML = weekdayLong(Today);
 		this.elem.querySelector('.day-2').innerHTML = weekdayLong(Tomorrow);
-		this.elem.querySelector('.rise-1').innerHTML = DateTime.fromJSDate(info.sun[0].sunrise).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
-		this.elem.querySelector('.rise-2').innerHTML = DateTime.fromJSDate(info.sun[1].sunrise).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
-		this.elem.querySelector('.set-1').innerHTML = DateTime.fromJSDate(info.sun[0].sunset).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
-		this.elem.querySelector('.set-2').innerHTML = DateTime.fromJSDate(info.sun[1].sunset).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
+		const sunTime = (when) => {
+			const dt = DateTime.fromJSDate(when);
+			return formatClock(dt, false) || dt.toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
+		};
+		this.elem.querySelector('.rise-1').innerHTML = sunTime(info.sun[0].sunrise);
+		this.elem.querySelector('.rise-2').innerHTML = sunTime(info.sun[1].sunrise);
+		this.elem.querySelector('.set-1').innerHTML = sunTime(info.sun[0].sunset);
+		this.elem.querySelector('.set-2').innerHTML = sunTime(info.sun[1].sunset);
 
 		const days = info.moon.map((MoonPhase) => {
 			const fill = {};

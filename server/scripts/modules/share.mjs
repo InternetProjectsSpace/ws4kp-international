@@ -1,3 +1,5 @@
+import { t } from './i18n/index.mjs';
+
 document.addEventListener('DOMContentLoaded', () => init());
 
 // shorthand mappings for frequently used values
@@ -12,7 +14,7 @@ const init = () => {
 
 	// if navigator.clipboard does not exist, change text
 	if (!navigator?.clipboard) {
-		shareLink.textContent = 'Get Permalink';
+		shareLink.textContent = t('Get Permalink');
 	}
 };
 

@@ -1,0 +1,14 @@
+# broadcast.local -> YouTube-edition WeatherStar stream, browser HLS player page (hls-preview/serve_hls.py, port 8098)
+# Install: sudo cp broadcast-local /etc/nginx/sites-available/ && sudo ln -s ../sites-available/broadcast-local /etc/nginx/sites-enabled/ && sudo nginx -t && sudo systemctl reload nginx
+# The .local name must resolve on your LAN (mDNS/Avahi alias, router DNS or a hosts entry): see RECON.md, "Optional LAN names".
+server {
+    listen 80;
+    server_name broadcast.local;
+
+    location / {
+        proxy_pass http://127.0.0.1:8098;
+        proxy_set_header Host $host;
+        proxy_buffering off;
+        proxy_read_timeout 1h;
+    }
+}
