@@ -1,0 +1,85 @@
+{
+ "product": "GOES-19 ABI ssa 13",
+ "source": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ssa/13/",
+ "updated": "2026-12-13T22:20:07.414851Z",
+ "width": 854,
+ "height": 367,
+ "city": {
+  "x": 376,
+  "y": 191
+ },
+ "frames": [
+  {
+   "file": "20263472010r3.jpg",
+   "time": "2026-12-13T20:10:00Z",
+   "sha1": "9d455855669da027f937036f8b95d4d2b97ab0c9",
+   "src": "20263472010_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472020r3.jpg",
+   "time": "2026-12-13T20:20:00Z",
+   "sha1": "31c673530f36ce7fa511a004a9488b466587c2ab",
+   "src": "20263472020_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472030r3.jpg",
+   "time": "2026-12-13T20:30:00Z",
+   "sha1": "3858cc15bdec32b0dd3b4c9804964c773f4ecac8",
+   "src": "20263472030_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472040r3.jpg",
+   "time": "2026-12-13T20:40:00Z",
+   "sha1": "d7852278ce67d4a226aa224aeabf18d98a1e3f78",
+   "src": "20263472040_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472050r3.jpg",
+   "time": "2026-12-13T20:50:00Z",
+   "sha1": "c988bdae973373bf3a3ae9547288e295b02b1f4b",
+   "src": "20263472050_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472100r3.jpg",
+   "time": "2026-12-13T21:00:00Z",
+   "sha1": "8b415ef188b538e0b044b6784d9c46696a8bd2d4",
+   "src": "20263472100_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472110r3.jpg",
+   "time": "2026-12-13T21:10:00Z",
+   "sha1": "3107d950e9d0c3482a73765c182e35e966d7f79b",
+   "src": "20263472110_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472120r3.jpg",
+   "time": "2026-12-13T21:20:00Z",
+   "sha1": "2445fabc52b9c15165cfc7d877f50a6438bd6978",
+   "src": "20263472120_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472130r3.jpg",
+   "time": "2026-12-13T21:30:00Z",
+   "sha1": "c54062dd2fd4c6b9352e1fb46e83cee77bb03fcd",
+   "src": "20263472130_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472140r3.jpg",
+   "time": "2026-12-13T21:40:00Z",
+   "sha1": "72eaecba069c8a93f8f0c1678660454d3bcf9804",
+   "src": "20263472140_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472150r3.jpg",
+   "time": "2026-12-13T21:50:00Z",
+   "sha1": "c1216727dd4bbc5badf45794c6154d159f786123",
+   "src": "20263472150_GOES19-ABI-ssa-13-3600x2160.jpg"
+  },
+  {
+   "file": "20263472200r3.jpg",
+   "time": "2026-12-13T22:00:00Z",
+   "sha1": "e316bdc3e3c5813de4dd7f78cfee43379325a5b2",
+   "src": "20263472200_GOES19-ABI-ssa-13-3600x2160.jpg"
+  }
+ ]
+}

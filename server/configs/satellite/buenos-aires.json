@@ -1,0 +1,17 @@
+{
+	"title": "Buenos Aires",
+	"satellite": "GOES19",
+	"sector": "ssa",
+	"product": "13",
+	"srcResolution": "3600x2160",
+	"center": { "latitude": -34.4754052, "longitude": -57.3728599 },
+	"widthKm": 1616.89995,
+	"heightKm": 868.00623,
+	"city": { "name": "Buenos Aires", "latitude": -34.6037, "longitude": -58.3816 },
+	"outputSize": [854, 367],
+	"outputDir": "server/scripts/goes-ssa",
+	"assetsDir": "satellite/goes-assets",
+	"framesPath": "scripts/goes-ssa/",
+	"keep": 12,
+	"productLabel": "GOES-19"
+}

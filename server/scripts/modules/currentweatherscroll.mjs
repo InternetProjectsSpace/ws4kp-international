@@ -2,6 +2,7 @@ import { elemForEach } from './utils/elem.mjs';
 import getCurrentWeather from './currentweather.mjs';
 import { currentDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
+import { t, localizeCondition } from './i18n/index.mjs';
 
 // constants
 const degree = String.fromCharCode(176);
@@ -71,28 +72,28 @@ const screens = [
 	},
 
 	// condition
-	(data) => `Condition: ${getConditionText(data.TextConditions)}`,
+	(data) => `${t('Condition')}: ${localizeCondition(getConditionText(data.TextConditions))}`,
 
 	// temperature
 	(data) => {
-		const text = `Temp: ${data.Temperature}${degree}${data.TemperatureUnit}`;
+		const text = `${t('Temp')}: ${data.Temperature}${degree}${data.TemperatureUnit}`;
 		return text;
 	},
 
 	// humidity
-	(data) => `Humidity: ${data.Humidity}%   Dewpoint: ${data.DewPoint}${degree}${data.TemperatureUnit}`,
+	(data) => `${t('Humidity')}: ${data.Humidity}%   ${t('Dewpoint')}: ${data.DewPoint}${degree}${data.TemperatureUnit}`,
 
 	// barometric pressure
-	(data) => `Barometric Pressure: ${data.Pressure} ${data.PressureUnit}`,
+	(data) => `${t('Barometric Pressure')}: ${data.Pressure} ${data.PressureUnit}`,
 
 	// wind
 	(data) => {
 		let text = data.WindSpeed > 0
-			? `Wind: ${data.WindDirection} ${data.WindSpeed} ${data.WindUnit}`
-			: 'Wind: Calm';
+			? `${t('Wind')}: ${data.WindDirection} ${data.WindSpeed} ${data.WindUnit}`
+			: `${t('Wind')}: ${t('Calm')}`;
 
 		if (data.WindGust > 0) {
-			text += `   Gusts to ${data.WindGust}`;
+			text += `   ${t('Gusts to')} ${data.WindGust}`;
 		}
 		return text;
 	},
@@ -100,7 +101,7 @@ const screens = [
 	// visibility
 	(data) => {
 		const distance = `${data.Ceiling} ${data.CeilingUnit}`;
-		return `Visib: ${data.Visibility} ${data.VisibilityUnit}   Ceiling: ${data.Ceiling === 0 ? 'Unlimited' : distance}`;
+		return `${t('Visib')}: ${data.Visibility} ${data.VisibilityUnit}   ${t('Ceiling')}: ${data.Ceiling === 0 ? t('Unlimited') : distance}`;
 	},
 ];
 

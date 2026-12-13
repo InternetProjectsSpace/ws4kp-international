@@ -57,6 +57,73 @@ const index = (req, res) => {
 	});
 };
 
+const CITY_NAME = /^[A-Za-z0-9][A-Za-z0-9_-]{0,40}$/;
+
+const readJsonFile = (filePath) => JSON.parse(fs.readFileSync(filePath, 'utf8'));
+
+// City list: ?name= loads an example, otherwise WS4KP_CITIES_FILE or a mounted ./cities.json.
+// No file means the browser keeps the built-in US lists.
+app.get('/api/cities', (req, res) => {
+	try {
+		const { name } = req.query;
+		if (name) {
+			if (!CITY_NAME.test(String(name))) {
+				res.status(400).json({ error: 'invalid city list name' });
+				return;
+			}
+			const example = path.join(__dirname, 'server', 'configs', 'cities', `${name}.json`);
+			if (!fs.existsSync(example)) {
+				res.status(404).json({ error: 'city list not found' });
+				return;
+			}
+			res.json({ source: 'example', name, ...readJsonFile(example) });
+			return;
+		}
+		const fromEnv = process.env.WS4KP_CITIES_FILE;
+		const mounted = path.join(__dirname, 'cities.json');
+		const file = (fromEnv && fs.existsSync(fromEnv)) ? fromEnv : (fs.existsSync(mounted) ? mounted : null);
+		if (!file) {
+			res.json({ source: 'default' });
+			return;
+		}
+		res.json({ source: 'file', ...readJsonFile(file) });
+	} catch (error) {
+		console.error('Unable to read cities config', error);
+		res.status(500).json({ error: 'unable to read cities config' });
+	}
+});
+
+// Satellite region config for the host fetcher and the optional Regional Satellite screen.
+app.get('/api/satellite', (req, res) => {
+	try {
+		const { name } = req.query;
+		if (name) {
+			if (!CITY_NAME.test(String(name))) {
+				res.status(400).json({ error: 'invalid satellite config name' });
+				return;
+			}
+			const example = path.join(__dirname, 'server', 'configs', 'satellite', `${name}.json`);
+			if (!fs.existsSync(example)) {
+				res.status(404).json({ error: 'satellite config not found' });
+				return;
+			}
+			res.json({ enabled: true, ...readJsonFile(example) });
+			return;
+		}
+		const fromEnv = process.env.WS4KP_SATELLITE_CONFIG;
+		const mounted = path.join(__dirname, 'satellite.json');
+		const file = (fromEnv && fs.existsSync(fromEnv)) ? fromEnv : (fs.existsSync(mounted) ? mounted : null);
+		if (!file) {
+			res.json({ enabled: false });
+			return;
+		}
+		res.json({ enabled: true, ...readJsonFile(file) });
+	} catch (error) {
+		console.error('Unable to read satellite config', error);
+		res.status(500).json({ error: 'unable to read satellite config' });
+	}
+});
+
 // debugging
 if (process.env?.DIST === '1') {
 	// distribution

@@ -1,9 +1,9 @@
-<%- include('header.ejs', {title: 'Hourly Forecast' , hasTime: true }) %>
+<%- include('header.ejs', {titleDual: {top: 'Hourly', bottom: 'Forecast', topKey: 'title.hourly.top', bottomKey: 'title.hourly.bottom'}, hasTime: true }) %>
 	<div class="main has-scroll hourly">
 		<div class="column-headers">
-			<div class="temp">TEMP</div>
-			<div class="like">LIKE</div>
-			<div class="wind">WIND</div>
+			<div class="temp" data-i18n="TEMP">TEMP</div>
+			<div class="like" data-i18n="LIKE">LIKE</div>
+			<div class="wind" data-i18n="WIND">WIND</div>
 		</div>
 		<div class="hourly-lines">
 			<div class="hourly-row template">

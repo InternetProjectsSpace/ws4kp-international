@@ -1,5 +1,6 @@
 import Setting from './utils/setting.mjs';
 import btnNavigateRefreshClick from '../index.mjs';
+import { SUPPORTED } from './i18n/index.mjs';
 
 document.addEventListener('DOMContentLoaded', () => {
 	init();
@@ -60,6 +61,7 @@ const init = () => {
 		[2, '24-hour'],
 	]);
 
+	// Normal (1.0) stays the default. Slow (1.25) is the optional calmer pace.
 	settings.speed = new Setting('speed', 'Speed', 'select', 1.0, null, true, [
 		[0.5, 'Very Fast'],
 		[0.75, 'Fast'],
@@ -67,6 +69,13 @@ const init = () => {
 		[1.25, 'Slow'],
 		[1.5, 'Very Slow'],
 	]);
+	// Screen pixels the hourly list moves per 30 fps tick. 1 matches a 30 fps capture; 2 is faster.
+	settings.hourlyPxPerTick = new Setting('hourlyPxPerTick', 'Hourly scroll (px/frame)', 'select', 1, null, true, [
+		[1, '1 px'],
+		[2, '2 px'],
+	]);
+	const languageOptions = SUPPORTED.map((code) => [code, code === 'es' ? 'Español' : 'English']);
+	settings.language = new Setting('language', 'Language', 'select', 'en', languageChange, true, languageOptions);
 	settings.experimentalFeatures = new Setting(
 		'experimentalFeatures',
 		'Experimental Features <a href="https://github.com/mwood77/ws4kp-international?tab=readme-ov-file#updates-in-1100" target="_blank" rel="noopener noreferrer">(info)</a>',
@@ -181,6 +190,16 @@ const wideScreenChange = (value) => {
 	} else {
 		container.classList.remove('wide');
 	}
+};
+
+const languageChange = (value) => {
+	const next = String(value);
+	if (languageChange.seen === undefined) {
+		languageChange.seen = next;
+		return;
+	}
+	if (languageChange.seen === next) return;
+	window.location.reload();
 };
 
 const kioskChange = (value) => {

@@ -23,7 +23,7 @@ class Setting {
 			this.myValue = urlState;
 		}
 		if (type === 'select' && urlValue !== undefined) {
-			urlState = parseFloat(urlValue);
+			urlState = parseSelectValue(urlValue);
 			this.myValue = urlState;
 		}
 
@@ -61,7 +61,7 @@ class Setting {
 
 		this.values.forEach(([value, text]) => {
 			const option = document.createElement('option');
-			option.value = value.toFixed(2);
+			option.value = formatSelectValue(value);
 
 			option.innerHTML = text;
 			select.append(option);
@@ -108,8 +108,8 @@ class Setting {
 	}
 
 	selectChange(e) {
-		// update the value
-		this.myValue = parseFloat(e.target.value);
+		// update the value (numeric settings stay numbers; language and similar stay strings)
+		this.myValue = parseSelectValue(e.target.value);
 		this.storeToLocalStorage(this.myValue);
 
 		// call the change action
@@ -170,8 +170,9 @@ class Setting {
 
 	selectHighlight(newValue) {
 		// set the dropdown to the provided value
+		const target = formatSelectValue(newValue);
 		this.element.querySelectorAll('option').forEach((elem) => {
-			elem.selected = newValue.toFixed(2) === elem.value;
+			elem.selected = target === elem.value;
 		});
 	}
 
@@ -185,5 +186,13 @@ class Setting {
 		}
 	}
 }
+
+const formatSelectValue = (value) => (typeof value === 'number' ? value.toFixed(2) : String(value));
+
+const parseSelectValue = (raw) => {
+	if (typeof raw === 'number') return raw;
+	if (typeof raw === 'string' && /^-?\d+(\.\d+)?$/.test(raw.trim())) return parseFloat(raw);
+	return raw;
+};
 
 export default Setting;

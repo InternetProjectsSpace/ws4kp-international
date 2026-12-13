@@ -4,6 +4,8 @@
 @font-face {
 	font-family: "Star4000";
 	src: url('../fonts/Star4000.woff') format('woff');
+	/* Accented letters and ¡ ¿ are supplied by the optional v2 font when it has been built. */
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 body {
@@ -252,6 +254,8 @@ body {
 @font-face {
 	font-family: "Star4000";
 	src: url('../fonts/Star4000.woff') format('woff');
+	/* Accented letters and ¡ ¿ are supplied by the optional v2 font when it has been built. */
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 @font-face {
@@ -262,6 +266,7 @@ body {
 @font-face {
 	font-family: 'Star4000 Extended';
 	src: url('../fonts/Star4000 Extended.woff') format('woff');
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 @font-face {
@@ -272,16 +277,19 @@ body {
 @font-face {
 	font-family: 'Star4000 Large Compressed';
 	src: url('../fonts/Star4000 Large Compressed.woff') format('woff');
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 @font-face {
 	font-family: 'Star4000 Large';
 	src: url('../fonts/Star4000 Large.ttf') format('truetype');
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 @font-face {
 	font-family: 'Star4000 Small';
 	src: url('../fonts/Star4000 Small.woff') format('woff');
+	unicode-range: U+0000-00A0, U+00A2-00BE, U+00C0, U+00C2-00C8, U+00CA-00CC, U+00CE-00D0, U+00D2, U+00D4-00DB, U+00DD-00E0, U+00E2-00E8, U+00EA-00EC, U+00EE-00F0, U+00F2, U+00F4-00F9, U+00FB, U+00FD-10FFFF;
 }
 
 #display {

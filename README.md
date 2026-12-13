@@ -9,7 +9,22 @@
 
 This project is a fork of [`ws4kp`](https://github.com/netbymatt/ws4kp) by [@netbymatt](https://github.com/netbymatt), which has been refactored to run on [Open Meteo's aggregated forecast API](https://open-meteo.com/en/docs). This means this fork of the `ws4kp` works for locations outside of the USA.
 
-A live version of this project is available at https://mwood77.github.io/ws4kp-international
+A live version of the upstream international project is available at https://mwood77.github.io/ws4kp-international
+
+## This fork
+
+[InternetProjectsSpace/ws4kp-international](https://github.com/InternetProjectsSpace/ws4kp-international) keeps the international edition and adds a few things that were first run for a Buenos Aires kiosk. English and the built-in US city lists stay the defaults, so an existing link behaves as it did.
+
+- **Travel and Regional cities** are a JSON file of `{ name, latitude, longitude, label? }`. With no file, Travel still scrolls the built-in US list and Regional still uses the US/AK/HI map. Forecasts for both come from Open-Meteo in one batched request (or a few, if the list is long), in the temperature unit selected in Settings. After local sunset the Travel row uses the next day's high and low and a daytime icon. Examples: `?cities=argentina` and `?cities=spain` (`server/configs/cities/`). Docker can mount a file at `/app/cities.json` or set `WS4KP_CITIES_FILE`. A `?cities=` query wins over the mounted file.
+- **Language** is a setting. English is the default. Spanish (Rioplatense labels, day names, conditions, and the local-forecast narrative) is `?settings-language-select=es`. Add another language by dropping a dictionary in `server/scripts/modules/i18n/` and registering it in `i18n/index.mjs` and the Language setting. The local-forecast date is parsed as a calendar date, so a `YYYY-MM-DD` stamp is no longer read as UTC midnight.
+- **Hourly scroll** advances on a 30 fps clock at the default speed, one whole screen pixel per frame (the Hourly scroll setting can select 2). The position comes from `requestAnimationFrame`, and the scroll is long enough to reach the last row. Speed still defaults to Normal; Slow is optional.
+- **Fetches** time out, retry on network errors and 408/429/5xx, and serve the last good JSON response (up to six hours, twenty minutes for alerts) if the retries fail.
+- **Regional Satellite** is an optional playlist entry next to Local Radar. The page plays a loop of GOES infrared frames produced on the host by `satellite/goes-ssa-fetch.py`. The window is a centre plus kilometres (or a lat/lon box) on the GOES fixed grid, not a hard-coded pixel crop. `server/configs/satellite/buenos-aires.json` is the example and still crops the Southern South America sector at `(1345, 908, 2065, 1217)`. Palette constants, the basemap generator, and the EUMETSAT/Himawari note are in [docs/SATELLITE.md](docs/SATELLITE.md). Radar is unchanged.
+- **Spanish-capable fonts** are not in this repository. See Fonts below and `font-build/README.md`.
+
+A Raspberry Pi deployment, including the satellite cron job and an optional 24/7 RTMP pipeline, is written up for a coding agent in [docs/DEPLOYMENT-FOR-CODING-AGENTS.md](docs/DEPLOYMENT-FOR-CODING-AGENTS.md).
+
+The MIT license is unchanged. Display code and the international Open-Meteo port remain the work of Mike Battaglia, [@netbymatt](https://github.com/netbymatt), and [Matt Walsh (mwood77)](https://github.com/mwood77).
 
 ## About
 
@@ -346,4 +361,8 @@ Found a bug? Please report it here:
 This web site should NOT be used in life threatening weather situations, or be relied on to inform the public of such situations. The Internet is an unreliable network subject to server and network outages and by nature is not suitable for such mission critical use. If you require such access to NWS data, please consider one of their subscription services. The authors of this web site shall not be held liable in the event of injury, death or property damage that occur as a result of disregarding this warning.
 
 The WeatherSTAR 4000 unit and technology is owned by The Weather Channel. This web site is a free, non-profit work by fans. All of the back ground graphics of this web site were created from scratch.  The icons were created by Charles Abel and Nick Smith (http://twcclassics.com/downloads/icons.html) as well as by Malek Masoud.  The fonts were originally created by Nick Smith (http://twcclassics.com/downloads/fonts.html).
+
+### Font license
+
+The Star4000 files under `server/fonts/` are Nick Smith's replicas, published by [TWCClassics](https://twcclassics.com/downloads/fonts.html). That page says they are free to download and use for any personal project, and that you may not use them for anything you plan to release to the public. This repository does not add modified fonts. `font-build/build_v2.py` can rebuild Spanish-capable `-v2` files locally from the fonts already checked out; `server/scripts/fonts.mjs` uses those files when they exist and otherwise leaves the originals in place. Do not commit the generated `-v2` files. Upstream already redistributes the unmodified fonts; that is a separate decision from publishing derivatives. The MIT license on this code does not relicense the fonts.
 

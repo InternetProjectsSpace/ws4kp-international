@@ -1,66 +1,57 @@
 // travel forecast display
+// Cities come from a user config (name, latitude, longitude, optional label) or, with no config,
+// the built-in US list in server/scripts/data/travelcities.js. Forecasts are one Open-Meteo batch.
 import STATUS from './status.mjs';
-import { json } from './utils/fetch.mjs';
 import { getWeatherRegionalIconFromIconLink } from './icons.mjs';
+import { getConditionText } from './utils/weather.mjs';
 import { DateTime } from '../vendor/auto/luxon.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
+import { loadCityLists, displayName } from './utils/cities.mjs';
+import fetchForecastBatch from './utils/openmeteo-batch.mjs';
+import ConversionHelpers from './utils/conversionHelpers.mjs';
+import { t, weekdayLong } from './i18n/index.mjs';
+
+const buildTiming = (count) => {
+	const pagesFloat = count / 4;
+	const pages = Math.max(0, Math.floor(pagesFloat) - 2);
+	const timingStep = 75 * 4;
+	const delay = [150 + timingStep];
+	for (let i = 0; i < pages; i += 1) delay.push(timingStep);
+	delay.push(150);
+	return delay;
+};
 
 class TravelForecast extends WeatherDisplay {
 	constructor(navId, elemId, defaultActive) {
-		// special height and width for scrolling
 		super(navId, elemId, 'Travel Forecast', defaultActive);
-
-		// Remove from loading screen
 		this.showOnProgress = false;
-
-		// set up the timing
 		this.timing.baseDelay = 20;
-		// page sizes are 4 cities, calculate the number of pages necessary plus overflow
-		const pagesFloat = TravelCities.length / 4;
-		const pages = Math.floor(pagesFloat) - 2; // first page is already displayed, last page doesn't happen
-		const extra = pages % 1;
-		const timingStep = 75 * 4;
-		this.timing.delay = [150 + timingStep];
-		// add additional pages
-		for (let i = 0; i < pages; i += 1) this.timing.delay.push(timingStep);
-		// add the extra (not exactly 4 pages portion)
-		if (extra !== 0) this.timing.delay.push(Math.round(this.extra * this.cityHeight));
-		// add the final 3 second delay
-		this.timing.delay.push(150);
+		const count = (typeof TravelCities !== 'undefined') ? TravelCities.length : 20;
+		this.timing.delay = buildTiming(count);
 	}
 
 	async getData() {
-		// super checks for enabled
 		if (!super.getData()) return;
-		const forecastPromises = TravelCities.map(async (city) => {
-			try {
-				// get point then forecast
-				if (!city.point) throw new Error('No pre-loaded point');
-				const forecast = await json(`https://api.weather.gov/gridpoints/${city.point.wfo}/${city.point.x},${city.point.y}/forecast`);
-				// determine today or tomorrow (shift periods by 1 if tomorrow)
-				const todayShift = forecast.properties.periods[0].isDaytime ? 0 : 1;
-				// return a pared-down forecast
-				return {
-					today: todayShift === 0,
-					high: forecast.properties.periods[todayShift].temperature,
-					low: forecast.properties.periods[todayShift + 1].temperature,
-					name: city.Name,
-					icon: getWeatherRegionalIconFromIconLink(forecast.properties.periods[todayShift].icon),
-				};
-			} catch (error) {
-				console.error(`GetTravelWeather for ${city.Name} failed`);
-				console.error(error.status, error.responseJSON);
-				return { name: city.Name, error: true };
-			}
+		const lists = await loadCityLists();
+		this.cities = lists.travel;
+		this.timing.delay = buildTiming(this.cities.length);
+		this.calcNavTiming();
+
+		const forecasts = await fetchForecastBatch(this.cities, {
+			current: 'is_day,temperature_2m,weather_code',
+			daily: 'weather_code,temperature_2m_max,temperature_2m_min',
+			forecastDays: 2,
 		});
 
-		// wait for all forecasts
-		const forecasts = await Promise.all(forecastPromises);
-		this.data = forecasts;
+		this.data = this.cities.map((city, index) => {
+			const forecast = forecasts[index];
+			const row = rowFromForecast(city, forecast);
+			if (!row) return { name: displayName(city), error: true };
+			return row;
+		});
 
-		// test for some data available in at least one forecast
-		const hasData = this.data.some((forecast) => forecast.high);
+		const hasData = this.data.some((forecast) => Number.isFinite(forecast.high));
 		if (!hasData) {
 			this.setStatus(STATUS.noData);
 			return;
@@ -71,94 +62,92 @@ class TravelForecast extends WeatherDisplay {
 	}
 
 	async drawLongCanvas() {
-		// get the element and populate
 		const list = this.elem.querySelector('.travel-lines');
 		list.innerHTML = '';
-
-		// set up variables
-		const cities = this.data;
-
-		const lines = cities.map((city) => {
+		const lines = this.data.map((city) => {
 			if (city.error) return false;
-			const fillValues = {
-				city,
-			};
-
-			// check for forecast data
-			if (city.icon) {
+			const fillValues = {};
+			if (Number.isFinite(city.high) && Number.isFinite(city.low)) {
 				fillValues.city = city.name;
-				// get temperatures and convert if necessary
-				const { low, high } = city;
-
-				// convert to strings with no decimal
-				const lowString = Math.round(low).toString();
-				const highString = Math.round(high).toString();
-
-				fillValues.low = lowString;
-				fillValues.high = highString;
-				const { icon } = city;
-
-				fillValues.icon = { type: 'img', src: icon };
+				fillValues.low = Math.round(ConversionHelpers.convertTemperatureUnits(city.low)).toString();
+				fillValues.high = Math.round(ConversionHelpers.convertTemperatureUnits(city.high)).toString();
+				fillValues.icon = { type: 'img', src: city.icon };
 			} else {
-				fillValues.error = 'NO TRAVEL DATA AVAILABLE';
+				fillValues.city = city.name;
+				fillValues.error = t('NO TRAVEL DATA AVAILABLE');
 			}
 			return this.fillTemplate('travel-row', fillValues);
-		}).filter((d) => d);
+		}).filter((row) => row);
 		list.append(...lines);
+
+		// Same bottom-of-list fix as the hourly screen: the fixed delays used to stop short.
+		const rowCount = list.querySelectorAll('.travel-row').length;
+		const listHeight = Math.max(list.offsetHeight, rowCount * 72 + 10);
+		const maxOffset = Math.max(0, listHeight - 289);
+		const neededTotal = 150 + maxOffset + 150;
+		const delays = this.timing.delay;
+		const total = delays.reduce((sum, value) => sum + value, 0);
+		if (neededTotal > total) {
+			delays[delays.length - 2] += neededTotal - total;
+			this.calcNavTiming();
+		}
 	}
 
 	async drawCanvas() {
-		// there are technically 2 canvases: the standard canvas and the extra-long canvas that contains the complete
-		// list of cities. The second canvas is copied into the standard canvas to create the scroll
 		super.drawCanvas();
-
-		// set up variables
-		const cities = this.data;
-
-		this.elem.querySelector('.header .title.dual .bottom').innerHTML = `For ${getTravelCitiesDayName(cities)}`;
-
+		const bottom = this.elem.querySelector('.header .title.dual .bottom');
+		if (bottom) bottom.innerHTML = `${t('For')} ${travelDayName(this.data)}`;
 		this.finishDraw();
 	}
 
 	async showCanvas() {
-		// special to travel forecast to draw the remainder of the canvas
 		await this.drawCanvas();
 		super.showCanvas();
 	}
 
-	// screen index change callback just runs the base count callback
 	screenIndexChange() {
 		this.baseCountChange(this.navBaseCount);
 	}
 
-	// base count change callback
 	baseCountChange(count) {
-		// calculate scroll offset and don't go past end
 		let offsetY = Math.min(this.elem.querySelector('.travel-lines').offsetHeight - 289, (count - 150));
-
-		// don't let offset go negative
 		if (offsetY < 0) offsetY = 0;
-
-		// copy the scrolled portion of the canvas
 		this.elem.querySelector('.main').scrollTo(0, offsetY);
-	}
-
-	// necessary to get the lastest long canvas when scrolling
-	getLongCanvas() {
-		return this.longCanvas;
 	}
 }
 
-// effectively returns early on the first found date
-const getTravelCitiesDayName = (cities) => cities.reduce((dayName, city) => {
-	if (city && dayName === '') {
-		// today or tomorrow
-		const day = DateTime.local().plus({ days: (city.today) ? 0 : 1 });
-		// return the day
-		return day.toLocaleString({ weekday: 'long' });
+// Nighttime at the city: show tomorrow's daytime high/low. Daytime: show today's.
+const rowFromForecast = (city, forecast) => {
+	const daily = forecast?.daily;
+	if (!daily?.time?.length || !daily.temperature_2m_max || !daily.temperature_2m_min) return null;
+	let isDay = forecast.current?.is_day;
+	if (isDay !== 0 && isDay !== 1 && forecast.timezone) {
+		const { hour } = DateTime.now().setZone(forecast.timezone);
+		isDay = (hour >= 7 && hour < 19) ? 1 : 0;
 	}
-	return dayName;
-}, '');
+	const index = isDay === 0 && daily.time.length > 1 ? 1 : 0;
+	const { temperature_2m_max: highs, temperature_2m_min: lows } = daily;
+	const high = highs[index];
+	const low = lows[index];
+	const code = daily.weather_code?.[index];
+	if (!Number.isFinite(high) || !Number.isFinite(low)) return null;
+	const text = Number.isFinite(code) ? getConditionText(code) : 'Clear sky';
+	return {
+		name: displayName(city),
+		today: index === 0,
+		high,
+		low,
+		timeZone: forecast.timezone,
+		// Travel cities show the day's condition, so the icon is the daytime one.
+		icon: getWeatherRegionalIconFromIconLink(text, 1),
+	};
+};
 
-// register display, not active by default
+const travelDayName = (cities) => {
+	const city = cities.find((row) => row && !row.error && row.timeZone);
+	if (!city) return '';
+	const day = DateTime.now().setZone(city.timeZone).plus({ days: city.today ? 0 : 1 });
+	return weekdayLong(day);
+};
+
 registerDisplay(new TravelForecast(5, 'travel', false));

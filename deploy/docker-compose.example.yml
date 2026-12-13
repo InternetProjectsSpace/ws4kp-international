@@ -1,0 +1,20 @@
+# Example only. Copy it and fill in the placeholders. Do not put stream keys,
+# LAN addresses, hostnames, or home-directory paths in the copy you commit.
+services:
+  weatherstar:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      TZ: <TIMEZONE>
+      # Optional. Omit both to keep the built-in US city lists.
+      WS4KP_CITIES_FILE: /app/cities.json
+      # Optional. Point this at a copy of server/configs/satellite/buenos-aires.json
+      # after you edit crop, sector, and city. The fetcher runs on the host, not here.
+      # WS4KP_SATELLITE_CONFIG: /app/satellite.json
+    volumes:
+      - <CITIES_FILE>:/app/cities.json:ro
+      # Frames produced by satellite/goes-ssa-fetch.py on the host.
+      - <SATELLITE_FRAMES_DIR>:/app/server/scripts/goes-ssa:ro
+      # - <SATELLITE_CONFIG>:/app/satellite.json:ro

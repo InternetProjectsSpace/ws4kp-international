@@ -4,6 +4,7 @@ import { getWeatherIconFromIconLink } from './icons.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
+import { localizeCondition } from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -32,7 +33,7 @@ class CustomWeatherStation extends WeatherDisplay {
 			return;
 		}
 
-		let condition = getConditionText(customWeatherParameters.conditionText);
+		let condition = localizeCondition(getConditionText(customWeatherParameters.conditionText));
 		if (condition.length > 15) {
 			condition = `${condition.slice(0, 15)}...`;
 		}

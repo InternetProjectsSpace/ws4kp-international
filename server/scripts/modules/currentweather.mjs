@@ -6,6 +6,7 @@ import { getWeatherIconFromIconLink } from './icons.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
+import { localizeCondition } from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -35,11 +36,11 @@ class CurrentWeather extends WeatherDisplay {
 		super.drawCanvas();
 
 		let condition = getConditionText(this.data.TextConditions);
+		const iconImage = getWeatherIconFromIconLink(condition, this.data.timeZone);
 		if (condition.length > 15) {
 			condition = shortConditions(condition);
 		}
-
-		const iconImage = getWeatherIconFromIconLink(condition, this.data.timeZone);
+		condition = localizeCondition(condition);
 		const pressureArrow = getPressureArrow(this.data);
 
 		const fill = {

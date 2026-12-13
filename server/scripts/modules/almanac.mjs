@@ -4,6 +4,7 @@ import { DateTime } from '../vendor/auto/luxon.mjs';
 import STATUS from './status.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
+import { t, weekdayLong, formatMonthDay } from './i18n/index.mjs';
 
 class Almanac extends WeatherDisplay {
 	constructor(navId, elemId) {
@@ -121,8 +122,8 @@ class Almanac extends WeatherDisplay {
 		const Tomorrow = Today.plus({ days: 1 });
 
 		// sun and moon data
-		this.elem.querySelector('.day-1').innerHTML = Today.toLocaleString({ weekday: 'long' });
-		this.elem.querySelector('.day-2').innerHTML = Tomorrow.toLocaleString({ weekday: 'long' });
+		this.elem.querySelector('.day-1').innerHTML = weekdayLong(Today);
+		this.elem.querySelector('.day-2').innerHTML = weekdayLong(Tomorrow);
 		this.elem.querySelector('.rise-1').innerHTML = DateTime.fromJSDate(info.sun[0].sunrise).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
 		this.elem.querySelector('.rise-2').innerHTML = DateTime.fromJSDate(info.sun[1].sunrise).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
 		this.elem.querySelector('.set-1').innerHTML = DateTime.fromJSDate(info.sun[0].sunset).toLocaleString(DateTime.TIME_SIMPLE).toLowerCase();
@@ -131,10 +132,8 @@ class Almanac extends WeatherDisplay {
 		const days = info.moon.map((MoonPhase) => {
 			const fill = {};
 
-			const date = MoonPhase.date.toLocaleString({ month: 'short', day: 'numeric' });
-
-			fill.date = date;
-			fill.type = MoonPhase.phase;
+			fill.date = formatMonthDay(MoonPhase.date);
+			fill.type = t(MoonPhase.phase);
 			fill.icon = { type: 'img', src: imageName(MoonPhase.phase) };
 
 			return this.fillTemplate('day', fill);
