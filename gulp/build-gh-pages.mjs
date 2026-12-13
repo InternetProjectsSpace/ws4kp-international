@@ -40,6 +40,7 @@ const mjsSources = [
 	'server/scripts/modules/latestobservations.mjs',
 	'server/scripts/modules/localforecast.mjs',
 	'server/scripts/modules/radar.mjs',
+	'server/scripts/modules/satellite.mjs',
 	'server/scripts/modules/regionalforecast.mjs',
 	'server/scripts/modules/travelforecast.mjs',
 	'server/scripts/modules/marine-forecast.mjs',
@@ -95,6 +96,9 @@ const compressHtml = async () => {
 const copyOtherFiles = () => src(['server/robots.txt', 'server/manifest.json'], { base: 'server/' })
 	.pipe(dest('./docs'));
 
-const build = series(clean, parallel(buildJs, copyCss, compressHtml, copyOtherFiles, compressJsData, compressJsVendor));
+const copyConfigs = () => src(['server/configs/**/*.json'], { base: 'server/' })
+	.pipe(dest('./docs'));
+
+const build = series(clean, parallel(buildJs, copyCss, compressHtml, copyOtherFiles, copyConfigs, compressJsData, compressJsVendor));
 
 export default build;

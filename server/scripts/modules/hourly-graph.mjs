@@ -5,6 +5,7 @@ import getHourlyData from './hourly.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { DateTime } from '../vendor/auto/luxon.mjs';
+import { getLanguage } from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -66,7 +67,7 @@ class HourlyGraph extends WeatherDisplay {
 		// calculate time scale
 		const timeScale = calcScale(0, 5, this.data.temperature.length - 1, availableWidth);
 		const startTime = DateTime.now().startOf('hour');
-		if (ConversionHelpers.getHoursFormat() === '12-hour') {
+		if (ConversionHelpers.getHoursFormat() === '12-hour' && getLanguage() !== 'es') {
 			document.querySelector('.x-axis .l-1').innerHTML = formatTime(startTime);
 			document.querySelector('.x-axis .l-2').innerHTML = formatTime(startTime.plus({ hour: 6 }));
 			document.querySelector('.x-axis .l-3').innerHTML = formatTime(startTime.plus({ hour: 12 }));

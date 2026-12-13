@@ -1,0 +1,9 @@
+[Unit]
+Description=Refresh the WeatherStar kiosk Chromium behind the BRB slate (stream and music keep running)
+After=weatherstar-youtube.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=<WEATHERSTAR_DIR>/stream-test
+ExecStart=<WEATHERSTAR_DIR>/stream-test/refresh-chromium.sh
+TimeoutStartSec=300

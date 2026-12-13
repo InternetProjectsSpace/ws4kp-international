@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily 04:00 (Pi local time, America/Argentina/Buenos_Aires) Chromium refresh for the WeatherStar broadcast
+
+[Timer]
+OnCalendar=*-*-* 04:00:00
+Persistent=false
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

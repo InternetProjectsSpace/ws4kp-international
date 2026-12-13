@@ -9,6 +9,7 @@ import { parseQueryString } from './share.mjs';
 import settings from './settings.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
+import { t, formatHeaderDate, formatClock } from './i18n/index.mjs';
 
 class WeatherDisplay {
 	constructor(navId, elemId, name, defaultEnabled) {
@@ -83,7 +84,7 @@ class WeatherDisplay {
 		checkbox.checked = this.isEnabled;
 		checkbox.addEventListener('change', (e) => this.checkboxChange(e));
 		const span = document.createElement('span');
-		span.innerHTML = this.name;
+		span.innerHTML = t(this.name);
 		const alert = document.createElement('span');
 		alert.innerHTML = '!!!';
 		alert.classList.add('alert');
@@ -221,13 +222,14 @@ class WeatherDisplay {
 		// Get the current date and time.
 		const now = DateTime.local().setZone(timeZone());
 
-		const time = now.toLocaleString({
+		const spanishClock = formatClock(now, true);
+		const time = (spanishClock || now.toLocaleString({
 			hour: '2-digit',
 			minute: '2-digit',
 			second: '2-digit',
 			hourCycle: ConversionHelpers.getHoursFormat() === '12-hour' ? 'h12' : 'h23',
-		}).padStart(11, ' ');
-		const date = now.toFormat(' ccc LLL ') + now.day.toString().padStart(2, ' ');
+		})).padStart(11, ' ');
+		const date = formatHeaderDate(now);
 
 		const dateElem = this.elem.querySelector('.date-time.date');
 		const timeElem = this.elem.querySelector('.date-time.time');

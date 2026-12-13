@@ -1,5 +1,6 @@
 import Setting from './utils/setting.mjs';
 import btnNavigateRefreshClick from '../index.mjs';
+import { SUPPORTED, t } from './i18n/index.mjs';
 
 document.addEventListener('DOMContentLoaded', () => {
 	init();
@@ -23,63 +24,71 @@ const settings = {
 
 const init = () => {
 	// Customizable measurement units
-	settings.windUnits = new Setting('windUnits', 'Wind Units', 'select', 2, windUnitsChange, true, [
+	settings.windUnits = new Setting('windUnits', t('Wind Units'), 'select', 2, windUnitsChange, true, [
 		[1, 'm/s'],
 		[2, 'km/h'],
-		[3, 'knots'],
+		[3, t('knots')],
 		[4, 'mph'],
-		[5, 'bft']
+		[5, 'bft'],
 	]);
-	settings.marineWindUnits = new Setting('marineWindUnits', 'Wind Units (Marine)', 'select', 1, marineWindUnitsChange, true, [
-		[1, 'knots'],
+	settings.marineWindUnits = new Setting('marineWindUnits', t('Wind Units (Marine)'), 'select', 1, marineWindUnitsChange, true, [
+		[1, t('knots')],
 		[2, 'm/s'],
 	]);
-	settings.marineWaveHeightUnits = new Setting('marineWaveHeightUnits', 'Wave Height Units', 'select', 1, marineWaveHeightUnitsChange, true, [
-		[1, 'feet'],
-		[2, 'meters'],
+	settings.marineWaveHeightUnits = new Setting('marineWaveHeightUnits', t('Wave Height Units'), 'select', 1, marineWaveHeightUnitsChange, true, [
+		[1, t('feet')],
+		[2, t('meters')],
 	]);
-	settings.temperatureUnits = new Setting('temperatureUnits', 'Temperature Units', 'select', 1, temperatureChangeUnits, true, [
+	settings.temperatureUnits = new Setting('temperatureUnits', t('Temperature Units'), 'select', 1, temperatureChangeUnits, true, [
 		[1, 'C'],
 		[2, 'F'],
 		[3, 'K'],
 	]);
-	settings.distanceUnits = new Setting('distanceUnits', 'Distance Units', 'select', 1, distanceChangeUnits, true, [
+	settings.distanceUnits = new Setting('distanceUnits', t('Distance Units'), 'select', 1, distanceChangeUnits, true, [
 		[1, 'km'],
 		[2, 'mi'],
 		[3, 'ft'],
-		[4, 'meters'],
+		[4, t('meters')],
 		[5, 'bananas'],
 	]);
-	settings.pressureUnits = new Setting('pressureUnits', 'Pressure Units', 'select', 1, pressureChangeUnits, true, [
+	settings.pressureUnits = new Setting('pressureUnits', t('Pressure Units'), 'select', 1, pressureChangeUnits, true, [
 		[1, 'hPa'],
 		[2, 'inHG'],
 		[3, 'mmHG'],
 	]);
-	settings.hoursFormat = new Setting('hoursFormat', 'Hours Format', 'select', 2, hoursChangeFormat, true, [
-		[1, '12-hour'],
-		[2, '24-hour'],
+	settings.hoursFormat = new Setting('hoursFormat', t('Hours Format'), 'select', 2, hoursChangeFormat, true, [
+		[1, t('12-hour')],
+		[2, t('24-hour')],
 	]);
 
-	settings.speed = new Setting('speed', 'Speed', 'select', 1.0, null, true, [
-		[0.5, 'Very Fast'],
-		[0.75, 'Fast'],
+	// Normal (1.0) stays the default. Slow (1.25) is the optional calmer pace.
+	settings.speed = new Setting('speed', t('Speed'), 'select', 1.0, null, true, [
+		[0.5, t('Very Fast')],
+		[0.75, t('Fast')],
 		[1.0, 'Normal'],
-		[1.25, 'Slow'],
-		[1.5, 'Very Slow'],
+		[1.25, t('Slow')],
+		[1.5, t('Very Slow')],
 	]);
+	// Screen pixels the hourly list moves per 30 fps tick. 1 matches a 30 fps capture; 2 is faster.
+	settings.hourlyPxPerTick = new Setting('hourlyPxPerTick', t('Hourly scroll (px/frame)'), 'select', 1, null, true, [
+		[1, '1 px'],
+		[2, '2 px'],
+	]);
+	const languageOptions = SUPPORTED.map((code) => [code, code === 'es' ? 'Español' : t('English')]);
+	settings.language = new Setting('language', t('Language'), 'select', 'en', languageChange, true, languageOptions);
 	settings.experimentalFeatures = new Setting(
 		'experimentalFeatures',
-		'Experimental Features <a href="https://github.com/mwood77/ws4kp-international?tab=readme-ov-file#updates-in-1100" target="_blank" rel="noopener noreferrer">(info)</a>',
+		`${t('Experimental Features')} <a href="https://github.com/mwood77/ws4kp-international?tab=readme-ov-file#updates-in-1100" target="_blank" rel="noopener noreferrer">(info)</a>`,
 		'checkbox',
 		false,
 		experimentalFeaturesChange,
 		true,
 	);
-	settings.hideWebamp = new Setting('hideWebamp', 'Hide Webamp (Winamp)', 'checkbox', false, hideWebampChange, true);
-	settings.scanLines = new Setting('scanLines', 'Enable Scan Lines', 'checkbox', false, scanLinesChange, true);
+	settings.hideWebamp = new Setting('hideWebamp', t('Hide Webamp (Winamp)'), 'checkbox', false, hideWebampChange, true);
+	settings.scanLines = new Setting('scanLines', t('Enable Scan Lines'), 'checkbox', false, scanLinesChange, true);
 
-	settings.wide = new Setting('wide', 'Widescreen', 'checkbox', false, wideScreenChange, true);
-	settings.kiosk = new Setting('kiosk', 'Kiosk', 'checkbox', false, kioskChange, false);
+	settings.wide = new Setting('wide', t('Widescreen'), 'checkbox', false, wideScreenChange, true);
+	settings.kiosk = new Setting('kiosk', t('Kiosk'), 'checkbox', false, kioskChange, false);
 
 	// generate html objects
 	const settingHtml = Object.values(settings).map((d) => d.generate());
@@ -181,6 +190,16 @@ const wideScreenChange = (value) => {
 	} else {
 		container.classList.remove('wide');
 	}
+};
+
+const languageChange = (value) => {
+	const next = String(value);
+	if (languageChange.seen === undefined) {
+		languageChange.seen = next;
+		return;
+	}
+	if (languageChange.seen === next) return;
+	window.location.reload();
 };
 
 const kioskChange = (value) => {

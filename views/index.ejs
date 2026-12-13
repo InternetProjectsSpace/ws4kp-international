@@ -53,6 +53,7 @@
   <script type="module" src="scripts/modules/latestobservations.mjs"></script>
   <script type="module" src="scripts/modules/localforecast.mjs"></script>
   <script type="module" src="scripts/modules/radar.mjs"></script>
+  <script type="module" src="scripts/modules/satellite.mjs"></script>
   <script type="module" src="scripts/modules/regionalforecast.mjs"></script>
   <script type="module" src="scripts/modules/travelforecast.mjs"></script>
   <script type="module" src="scripts/modules/progress.mjs"></script>
@@ -75,13 +76,13 @@
 
 
   <div id="divQuery">
-		<input id="txtAddress" type="text" value="" placeholder="Zip or City, State" />
+		<input id="txtAddress" type="text" value="" placeholder="Zip or City, State" data-i18n-placeholder="Zip or City, State" />
 		<div class="buttons">
-			<button id="btnGetGps" type="button" title="Get GPS Location"><img src="images/nav/ic_gps_fixed_black_18dp_1x.png" class="light"/>
+			<button id="btnGetGps" type="button" title="Get GPS Location" data-i18n-title="Get GPS Location"><img src="images/nav/ic_gps_fixed_black_18dp_1x.png" class="light"/>
 				<img src="images/nav/ic_gps_fixed_white_18dp_1x.png" class="dark"/>
 			</button>
-			<button id="btnGetLatLng" type="submit">GO</button>
-			<button id="btnClearQuery" type="reset">Reset</button>
+			<button id="btnGetLatLng" type="submit" data-i18n="GO">GO</button>
+			<button id="btnClearQuery" type="reset" data-i18n="Reset">Reset</button>
 		</div>
   </div>
   <div id="version" style="display:none">
@@ -94,7 +95,7 @@
         <div>
           <div class="title">WeatherStar 4000+ (Intl)</div>
 					<div class="version">v<%- version %></div>
-          <div class="instructions">Enter your location above to continue</div>
+          <div class="instructions" data-i18n="Enter your location above to continue">Enter your location above to continue</div>
         </div>
       </div>
       <div id="progress-html" class="weather-display">
@@ -129,6 +130,9 @@
       </div>
       <div id="radar-html" class="weather-display">
         <%- include('partials/radar.ejs') %>
+      </div>
+      <div id="satellite-html" class="weather-display">
+        <%- include('partials/satellite.ejs') %>
       </div>
       <div id="hazards-html" class="weather-display">
         <%- include('partials/hazards.ejs') %>
@@ -180,7 +184,7 @@
     <br />
     <br />
     Background info, linking, Q&A, other uses, and questions?<br />
-    - <a href="https://github.com/mwood77/ws4kp-international#weatherstar-4000-international" target="_blank">Check the readme</a>
+    - <a href="https://github.com/mwood77/ws4kp-international#weatherstar-4000-international" target="_blank" data-i18n="Check the readme">Check the readme</a>
   </div>
 
   <div class="info">
@@ -201,38 +205,38 @@
     </div>
   </div>
 
-  <div class='heading'>Selected displays</div>
+  <div class='heading' data-i18n="Selected displays">Selected displays</div>
   <div id='enabledDisplays'>
 
   </div>
 
-	<div class='heading'>Settings</div>
+	<div class='heading' data-i18n="Settings">Settings</div>
 	<div id='settings'>
 	</div>
 
-	<div class='heading'>Sharing</div>
+	<div class='heading' data-i18n="Sharing">Sharing</div>
 	<div class='info'>
-		<a href='' id='share-link'>Copy Permalink</a> <span id="share-link-copied">Link copied to clipboard!</span>
+		<a href='' id='share-link' data-i18n="Copy Permalink">Copy Permalink</a> <span id="share-link-copied" data-i18n="Link copied to clipboard!">Link copied to clipboard!</span>
 		<div id="share-link-instructions">
-			Copy this long URL:
+			<span data-i18n="Copy this long URL:">Copy this long URL:</span>
 			<input type='text' id="share-link-url"></div>
 		</div>
 	</div>
 
-	<div class='heading'>Forecast Information</div>
+	<div class='heading' data-i18n="Forecast Information">Forecast Information</div>
   <div id="divInfo">
-    Location: <span id="spanCity"></span> <span id="spanState"></span><br />
+    <span data-i18n="Location:">Location:</span> <span id="spanCity"></span> <span id="spanState"></span><br />
   </div>
 
   <div id="divRefresh">
-    Last Update: <span id="spanLastRefresh">(None)</span><br />
-    <input id="chkAutoRefresh" name="chkAutoRefresh" type="checkbox" /><label id="lblRefreshCountDown" for="chkAutoRefresh">Auto Refresh: <span id="spanRefreshCountDown">--:--</span></label>
+    <span data-i18n="Last Update:">Last Update:</span> <span id="spanLastRefresh" data-i18n="(None)">(None)</span><br />
+    <input id="chkAutoRefresh" name="chkAutoRefresh" type="checkbox" /><label id="lblRefreshCountDown" for="chkAutoRefresh"><span data-i18n="Auto Refresh">Auto Refresh</span>: <span id="spanRefreshCountDown">--:--</span></label>
   </div>
 
-  <div class='heading'>Personal Weather Station Information</div>
+  <div class='heading' data-i18n="Personal Weather Station Information">Personal Weather Station Information</div>
   <div id="divInfo">
-    Station Id: <span id="customSpanStationId"></span><br />
-    Last Update: <span id="customSpanLastRefresh">(None)</span><br />
+    <span data-i18n="Station Id:">Station Id:</span> <span id="customSpanStationId"></span><br />
+    <span data-i18n="Last Update:">Last Update:</span> <span id="customSpanLastRefresh" data-i18n="(None)">(None)</span><br />
   </div>
 
   <script type="module">

@@ -4,15 +4,15 @@
 	<% } %>
 	<% if (locals?.titleDual) { %>
 		<div class="title dual" id="dualTitle">
-			<div class="top" id="topTitle">
+			<div class="top" id="topTitle" data-i18n="<%= titleDual.topKey || titleDual.top %>">
 				<%-titleDual.top %>
 			</div>
-			<div class="bottom" id="bottomTitle">
+			<div class="bottom" id="bottomTitle" data-i18n="<%= titleDual.bottomKey || titleDual.bottom %>">
 				<%-titleDual.bottom %>
 			</div>
 		</div>
 		<% } else { %>
-			<div class="title single">
+			<div class="title single" data-i18n="<%= title %>">
 				<%-title %>
 			</div>
 			<% } %>

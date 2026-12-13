@@ -1,7 +1,11 @@
+import { getLanguage, t } from '../i18n/index.mjs';
+import { COMPASS } from './es.mjs';
+
 // wind direction
 const directionToNSEW = (Direction) => {
 	const val = Math.floor((Direction / 22.5) + 0.5);
-	const arr = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+	const english = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+	const arr = getLanguage() === 'es' ? COMPASS : english;
 	return arr[(val % 16)];
 };
 
@@ -79,6 +83,9 @@ function getMarineAdvisory(periodMarineData, dailyWindMinMaxInKnots) {
 		advisory = sanitizedAdvisory;
 	}
 
+	['Small Craft Advisory', 'Rough Seas Advisory', 'Hazardous Seas Warning', 'Rough Surf Advisory', ' (Wind)', ' (Gale)', ' (Storm)'].forEach((phrase) => {
+		if (advisory.includes(phrase)) advisory = advisory.replace(phrase, t(phrase));
+	});
 	return advisory.toUpperCase();
 }
 

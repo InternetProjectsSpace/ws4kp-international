@@ -31,7 +31,7 @@ class LocalForecast extends WeatherDisplay {
 		const conditions = [];
 
 		localForecastTextByDay.forEach((forecast) => {
-			const page = Object.values(forecast.periods).map((forecastText) => ({
+			const page = Object.values(forecast.periods).filter((forecastText) => forecastText?.text).map((forecastText) => ({
 				DayName: forecast.date,
 				Text: forecastText.text,
 			}));

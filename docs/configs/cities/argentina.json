@@ -1,0 +1,16 @@
+{
+	"cities": [
+		{ "name": "Córdoba", "latitude": -31.4201, "longitude": -64.1888, "label": "Córdoba" },
+		{ "name": "Rosario", "latitude": -32.9442, "longitude": -60.6505, "label": "Rosario" },
+		{ "name": "Mendoza", "latitude": -32.8895, "longitude": -68.8458, "label": "Mendoza" },
+		{ "name": "Mar del Plata", "latitude": -38.0055, "longitude": -57.5426, "label": "Mar del Plata" },
+		{ "name": "Salta", "latitude": -24.7859, "longitude": -65.4117, "label": "Salta" },
+		{ "name": "San Miguel de Tucumán", "latitude": -26.8083, "longitude": -65.2176, "label": "Tucumán" },
+		{ "name": "Neuquén", "latitude": -38.9516, "longitude": -68.0591, "label": "Neuquén" },
+		{ "name": "San Carlos de Bariloche", "latitude": -41.1335, "longitude": -71.3103, "label": "Bariloche" },
+		{ "name": "Ushuaia", "latitude": -54.8019, "longitude": -68.303, "label": "Ushuaia" },
+		{ "name": "Puerto Iguazú", "latitude": -25.5972, "longitude": -54.5786, "label": "Iguazú" },
+		{ "name": "Santa Fe", "latitude": -31.6333, "longitude": -60.7, "label": "Santa Fe" },
+		{ "name": "Comodoro Rivadavia", "latitude": -45.8641, "longitude": -67.4966, "label": "Comodoro" }
+	]
+}

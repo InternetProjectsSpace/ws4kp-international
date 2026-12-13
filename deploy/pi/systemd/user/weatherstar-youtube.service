@@ -1,0 +1,20 @@
+[Unit]
+Description=WeatherStar Buenos Aires 24/7 YouTube Live broadcaster (+ LAN HLS :8098)
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=<WEATHERSTAR_DIR>/stream-test
+# The stream key is NEVER stored in this repo. Put STREAM_KEY=<YOUTUBE_STREAM_KEY> in this file (chmod 600, not committed); see env/stream.env.example.
+EnvironmentFile=<HOME>/.config/weatherstar/stream.env
+ExecStartPre=-<WEATHERSTAR_DIR>/stream-test/stream.sh stop
+ExecStart=<WEATHERSTAR_DIR>/stream-test/stream.sh run
+ExecStopPost=-/bin/bash -c 'rm -f /tmp/stream-test/*.pid /tmp/stream-test/pgid'
+Restart=always
+RestartSec=10
+KillMode=control-group
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target

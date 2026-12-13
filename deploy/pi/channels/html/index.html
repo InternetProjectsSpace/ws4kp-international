@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WeatherStar Channels</title>
+<script>if (!/(\/|\.html)$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash);</script>
+<link rel="stylesheet" href="channels.css?v=20261210shuffle">
+</head>
+<body>
+  <!-- Menu -->
+  <main id="menu" class="screen active">
+    <div class="menu-box">
+      <h1><span class="the">The</span> WeatherStar <span class="ch">Channels</span></h1>
+      <nav>
+        <button class="pick" data-ch="tampa" autofocus>
+          <span class="t">WeatherStar Pinellas County</span>
+          <span class="s">Palm Harbor / Clearwater / Oldsmar / Tampa / St. Pete</span>
+        </button>
+        <button class="pick" data-ch="ba">
+          <span class="t">WeatherStar Buenos Aires</span>
+          <span class="s">Ciudad de Buenos Aires, Argentina</span>
+        </button>
+        <!-- 2026-12-11es: Spanish edition (weatherstar-ba-es :8096 via /ws-es/), full shared LAN music library -->
+        <button class="pick" data-ch="baes">
+          <span class="t es-label">WeatherStar Buenos Aires (en Español)</span>
+          <span class="s">Ciudad de Buenos Aires, Argentina</span>
+        </button>
+      </nav>
+      <p class="hint">UP / DOWN to choose  -  OK to watch  -  BACK returns here</p>
+      <!-- 2026-12-11broadcast: Broadcast = YouTube-edition HLS web player (:8098), same window.
+           Status / Recipes: short text line under the remote hint, same font/size/colour as the hint.
+           hrefs are the Tailscale fallback; channels.js rewrites them for LAN hosts. -->
+      <p class="links"><a class="lnk lnk-status" href="https://<TAILSCALE_HOSTNAME>/status">Status</a><span class="sep" aria-hidden="true">&middot;</span><a class="lnk lnk-recipes" href="https://<TAILSCALE_HOSTNAME>/">Recipes</a><span class="sep" aria-hidden="true">&middot;</span><a class="lnk lnk-mempool" href="http://<TAILSCALE_HOSTNAME>:8080/" target="_blank" rel="noopener">Mempool</a><span class="sep" aria-hidden="true">&middot;</span><a class="lnk lnk-broadcast" href="http://<TAILSCALE_HOSTNAME>:8098/">Local Feed</a><span class="sep" aria-hidden="true">&middot;</span><a class="lnk lnk-youtube" href="<YOUTUBE_CHANNEL_LIVE_URL>">Live Broadcast</a></p>
+      <!-- 2026-12-10shuffle: now playing with previous / next song buttons (shown once a song is playing) -->
+      <div class="npbar" id="npbar" hidden>
+        <button type="button" class="skip" id="skip-back" aria-label="Previous song" title="Previous song"><svg viewBox="0 0 10 14" aria-hidden="true" focusable="false"><polygon points="9,1 1,7 9,13"/></svg></button>
+        <p class="np" id="np-menu"></p>
+        <button type="button" class="skip" id="skip-next" aria-label="Next song" title="Next song"><svg viewBox="0 0 10 14" aria-hidden="true" focusable="false"><polygon points="1,1 9,7 1,13"/></svg></button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Channel -->
+  <section id="channel" class="screen">
+    <iframe id="slotA" class="slot" tabindex="-1" title="WeatherStar" allow="autoplay; fullscreen"></iframe>
+    <iframe id="slotB" class="slot" tabindex="-1" title="WeatherStar" allow="autoplay; fullscreen"></iframe>
+    <div id="caption" class="caption"></div>
+    <div id="start" class="start" hidden>
+      <button id="startBtn">Press OK to start the music</button>
+    </div>
+  </section>
+
+  <!-- ONE audio element for the whole session: never recreated, never touched by city changes -->
+  <audio id="music" preload="auto"></audio>
+  <!-- 2026-12-08xm: holiday music only Thanksgiving..Jan 1 (see season.js) -->
+  <script src="season.js"></script>
+  <script src="channels.js?v=20261210shuffle"></script>
+  <!-- 2026-12-13years: "(YY)" original release-year markers for real Weather Channel tracks -->
+  <script src="twc-years.js?v=20261213years"></script>
+</body>
+</html>

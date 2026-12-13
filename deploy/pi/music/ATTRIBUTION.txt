@@ -1,0 +1,53 @@
+Music credits for the YouTube WeatherStar stream description
+=======================================================================
+Tracks in stream-test/music/ are licensed CC BY 4.0, CC BY 3.0 or CC0,
+except 1 original public-domain arrangement (see below).
+CC BY allows use in streams (including monetized ones) as long as credit is
+given; CC0 needs no credit (listed below for completeness). Paste the lines
+below into the YouTube stream description.
+
+--- Copy from here ---
+Music:
+"Latest Observations" and "Holiday Travel Forecast" from ws4kp-music by netbymatt
+(https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/)
+
+"Local Forecast" and "Local Forecast - Slower", plus
+"Airport Lounge", "Awesome Call", "Backbay Lounge", "Bossa Antigua", "Clean Soul", "Cool Vibes", "Daybreak", "Flutey Funk", "Funkorama", "Funky Chunk", "Groove Grove", "Hep Cats", "Intractable", "Jazz Brunch", "Just As Soon", "Kool Kats", "Late Night Radio", "Light Thought var 1", "Lobby Time", "Miami Viceroy", "Mining by Moonlight", "Modern Jazz Samba", "Numinous Shine", "On Hold for You", "Past Sadness", "Pleasant Porridge", "Sidewalk Shade - slower", "Smooth Lovin", "Soporific", "Space 1990", "Space 1990-B", "Suave Standpipe", "Summer Day", "Ultralounge", "Wallpaper"
+by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
+
+"Closer To Jazz", "Code Blue", "Cop A Feel", "Dat Groove (Full Track)", "Sideways Samba", "Smooth Sailing (Full Track)", "Standard Jazz Bars", "Summer Sidewalk"
+by Jason Shaw (audionautix.com), licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+"A Cloudy Morning" music by Matthew Pablo (www.matthewpablo.com),
+licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+CC0 (public domain dedication, no attribution required):
+"(Basically not) Fusion Jazz" by Spring (opengameart.org),
+"Midnight Cruiser" by Zane Little Music (opengameart.org),
+"Slow Stride" by isaiah658 (opengameart.org)
+--- To here ---
+
+Where the tracks are:
+- music/normal/  : 63 tracks = 13 from ws4kp-music "Latest Observations" + 2 Kevin MacLeod
+                   "Local Forecast" tracks + 47 CC BY / CC0 jazz tracks added 2026-12-11
+                   (35 Kevin MacLeod CC BY 4.0, 8 Jason Shaw/Audionautix CC BY 4.0,
+                   1 Matthew Pablo CC BY 3.0, 3 CC0)
+                   + 1 original arrangement added 2026-12-11:
+                   "9 de Julio (WeatherStar Smooth Jazz)" - "9 de Julio" by Jose Luis Padula
+                   (1918), public domain; original WeatherStar-style smooth-jazz arrangement
+                   rendered for this stream, no YouTube credit required
+                   (playlist-normal.txt; Jan 1 - Nov 25;
+                   during Nov 26 - Dec 31 they alternate with the holiday tracks)
+- music/holiday/ : 13 tracks from ws4kp-music "Holiday Travel Forecast"
+                   (playlist-holiday.txt; Nov 26 - Dec 31)
+
+Not used on this stream: the 4 bundled ws4kp tracks (Catch the Sun, Crisp day,
+Rolling Clouds, Strong Breeze). They come from ws4kp-music "Current Conditions",
+which was made on Suno's free plan; per that repo's LICENSE.md those tracks are
+owned by Suno and non-commercial only. They are still in ../music/shared/ for LAN use.
+Also not used: Space Jazz, Spy Glass, Wednesday Night (Funk Fusion), Vibing Over Venus
+(rejected by Matt).

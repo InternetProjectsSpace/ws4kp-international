@@ -1,4 +1,5 @@
 // regional forecast and observations
+import { t } from './i18n/index.mjs';
 import { loadImg } from './utils/image.mjs';
 import STATUS, { calcStatusClass, statusClasses } from './status.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
@@ -37,7 +38,7 @@ class Progress extends WeatherDisplay {
 		const lines = displays.map((display, index) => {
 			if (display.showOnProgress === false) return false;
 			const fill = {
-				name: display.name,
+				name: t(display.name),
 			};
 
 			const statusClass = calcStatusClass(display.status);

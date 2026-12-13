@@ -6,6 +6,8 @@ import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getAirQualityPoint } from './utils/weather.mjs';
 import ExperimentalFeatures from './utils/experimental.mjs';
+import { DateTime } from '../vendor/auto/luxon.mjs';
+import { t, weekdayLong } from './i18n/index.mjs';
 
 class AirQualityForecast extends WeatherDisplay {
 	constructor(navId, elemId, defaultActive) {
@@ -252,7 +254,7 @@ const aggregateHourlyData = (hourlyDataArray, startingPosition, endingPosition) 
 
 const parseAirQualityData = (_weatherParameters, aqiData, coreData) => {
 	const todayDate = aqiData.hourly.time?.[0];
-	const todayName = todayDate ? new Date(todayDate).toLocaleDateString(undefined, { weekday: 'long', timeZone: _weatherParameters.timezone }) : 'Today';
+	const todayName = todayDate ? weekdayLong(DateTime.fromISO(todayDate, { setZone: true })) : t('Today');
 
 	const today = {
 		text: todayName,

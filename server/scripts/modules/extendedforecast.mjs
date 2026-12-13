@@ -6,6 +6,10 @@ import { getWeatherIconFromIconLink } from './icons.mjs';
 import WeatherDisplay from './weatherdisplay.mjs';
 import { registerDisplay } from './navigation.mjs';
 import { getConditionText } from './utils/weather.mjs';
+import { DateTime } from '../vendor/auto/luxon.mjs';
+import {
+	localizeCondition, weekdayLong, weekdayShort, getLanguage,
+} from './i18n/index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
 
@@ -59,7 +63,7 @@ class ExtendedForecast extends WeatherDisplay {
 		const days = forecast.map((Day) => {
 			const fill = {
 				icon: { type: 'img', src: Day.icon },
-				condition: ExtendedForecast.dayConditionTextSanitizer(Day.text),
+				condition: localizeCondition(ExtendedForecast.dayConditionTextSanitizer(Day.text)),
 				date: Day.dayName,
 			};
 
@@ -94,7 +98,9 @@ const parse = (fullForecast) => {
 			text,
 			icon: getWeatherIconFromIconLink(text, fullForecast.timeZone, true),
 			date,
-			dayName: date.toLocaleDateString('en-US', { weekday: 'long' }),
+			dayName: getLanguage() === 'es'
+				? weekdayShort(DateTime.fromJSDate(date))
+				: weekdayLong(DateTime.fromJSDate(date)),
 			high: ConversionHelpers.convertTemperatureUnits(period.temperature_2m_max),
 			low: ConversionHelpers.convertTemperatureUnits(period.temperature_2m_min),
 		};

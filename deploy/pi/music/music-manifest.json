@@ -1,0 +1,3411 @@
+{
+ "generated": "2026-12-13",
+ "ws4kp_music_commit": "881b937a5d0c37d060fcf01eacc5325a40f9bdb6",
+ "counts": {
+  "licensed_commercial": 81,
+  "cc_by": 69,
+  "cc0": 3,
+  "restricted_noncommercial": 4,
+  "custom_generated": 2
+ },
+ "by_pi_location": {
+  "lan-shared": {
+   "licensed_commercial": 81,
+   "cc_by": 56,
+   "cc0": 1,
+   "restricted_noncommercial": 4,
+   "custom_generated": 2
+  },
+  "deprecated": {
+   "cc_by": 13,
+   "cc0": 2
+  },
+  "broadcast-normal": {
+   "cc_by": 46,
+   "cc0": 1,
+   "custom_generated": 1
+  },
+  "broadcast-holiday": {
+   "cc_by": 11
+  },
+  "upstream-default-bundle": {
+   "restricted_noncommercial": 4
+  }
+ },
+ "tracks": [
+  {
+   "track": "Joy to the World",
+   "artist": "Bruce Mitchell",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01. Bruce Mitchell - Joy to the World.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "ef956d9e9074"
+  },
+  {
+   "track": "Something Beautiful",
+   "artist": "Christopher Mason",
+   "album": "Something Beautiful",
+   "year": "1988",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id AVrUFFZhYTA ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Something Beautiful [AVrUFFZhYTA].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "edb3f0727915"
+  },
+  {
+   "track": "Dark Passage",
+   "artist": "Clifford Marshall Van Buren",
+   "album": "Discantus",
+   "year": "1990",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id T5umkDLypsw ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Dark Passage [T5umkDLypsw].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "f327d0a85831"
+  },
+  {
+   "track": "Distant Thoughts",
+   "artist": "Dan Siegel",
+   "album": "Northern Nights",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04 - Distant Thoughts.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "10687f734fb4"
+  },
+  {
+   "track": "Feelin' Happy",
+   "artist": "Dan Siegel",
+   "album": "Northern Nights",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01 - Feelin' Happy.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "5fbdb6c0891a"
+  },
+  {
+   "track": "Just For The Moment",
+   "artist": "Dan Siegel",
+   "album": "Northern Nights",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08 - Just For The Moment.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "95c50a4b9560"
+  },
+  {
+   "track": "Love Is The Power",
+   "artist": "Dan Siegel",
+   "album": "Northern Nights",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 - Love Is The Power.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "4e5221208b31"
+  },
+  {
+   "track": "Northern Nights",
+   "artist": "Dan Siegel",
+   "album": "Northern Nights",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "05 - Northern Nights.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "413950043346"
+  },
+  {
+   "track": "Milagro",
+   "artist": "Dave Grusin",
+   "album": "Migration",
+   "year": "1989",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "13 Milagro - Dave Grusin.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "56b057278b84"
+  },
+  {
+   "track": "Old Bones",
+   "artist": "Dave Grusin",
+   "album": "Migration",
+   "year": "1989",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 Old Bones - Dave Grusin.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "ae59a9a0d775"
+  },
+  {
+   "track": "Polina",
+   "artist": "Dave Grusin",
+   "album": "Migration",
+   "year": "1989",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "09 Polina - Dave Grusin.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "a67993b44045"
+  },
+  {
+   "track": "Southwest Passage",
+   "artist": "Dave Grusin",
+   "album": "Migration",
+   "year": "1989",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02 Southwest Passage - Dave Grusin.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "c84283bad4b8"
+  },
+  {
+   "track": "I Saw Three Ships",
+   "artist": "David Arkenstone",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "11. David Arkenstone - I Saw Three Ships.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e9e9b0c57131"
+  },
+  {
+   "track": "Freedom at Midnight",
+   "artist": "David Benoit",
+   "album": "Freedom at Midnight",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01. Freedom at Midnight.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e55bd8de294b"
+  },
+  {
+   "track": "Kei's Song",
+   "artist": "David Benoit",
+   "album": "Freedom at Midnight",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03. Kei's Song.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "fe4c558e1a63"
+  },
+  {
+   "track": "O Holy Night / Little Drummer Boy",
+   "artist": "David Benoit",
+   "album": "Christmastime",
+   "year": "1983",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id mVITPA30N30 ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "O Holy Night ⧸ Little Drummer Boy [mVITPA30N30].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "8b49037dc804"
+  },
+  {
+   "track": "Passion Walk",
+   "artist": "David Benoit",
+   "album": "Freedom at Midnight",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08. Passion Walk.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "f6b1d98929a2"
+  },
+  {
+   "track": "Away in a Manger",
+   "artist": "David Darling",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "10. David Darling - Away in a Manger.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "93993c2945c7"
+  },
+  {
+   "track": "Desert Rain",
+   "artist": "David Lanz & Paul Speer",
+   "album": "Desert Vision",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03. Desert Rain.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "6e58bb1c1738"
+  },
+  {
+   "track": "O Holy Night",
+   "artist": "David Lanz & Paul Speer",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06. David Lanz & Paul Speer - O Holy Night.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "8245ee71d7fe"
+  },
+  {
+   "track": "Rock the Herald Angels",
+   "artist": "David Lanz & Paul Speer",
+   "album": "Narada Christmas Collection Volume 2",
+   "year": "1992",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07 - David Lanz & Paul Speer - Rock the Herald Angels.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "6f79a63f8466"
+  },
+  {
+   "track": "Seguaro",
+   "artist": "David Lanz & Paul Speer",
+   "album": "Desert Vision",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02. Seguaro.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "7774cd0ebbde"
+  },
+  {
+   "track": "Stormlight",
+   "artist": "David Lanz & Paul Speer",
+   "album": "Desert Vision",
+   "year": "1987",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08. Stormlight.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "50182ba033c3"
+  },
+  {
+   "track": "Searchin' or Runnin'?",
+   "artist": "Emiel van Egdom",
+   "album": "This Is for You",
+   "year": "1988",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Metadata from filename plus web lookup - confirm album/year",
+   "included_in_repo": false,
+   "pi_files": [
+    "Weather Channel - Searchin or Runnin by Emiel van Egdom.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "3306d51c7800"
+  },
+  {
+   "track": "Auld Lang Syne",
+   "artist": "Eric Tingstad & Nancy Rumbel",
+   "album": "The Gift (Acoustic Offerings for the Holiday Season)",
+   "year": "1985",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id GeRLkOAdY9c ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Auld Lang Syne [GeRLkOAdY9c].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "f60bea692635"
+  },
+  {
+   "track": "Good King Wenceslas",
+   "artist": "Eric Tingstad & Nancy Rumbel",
+   "album": "The Gift (Acoustic Offerings for the Holiday Season)",
+   "year": "1985",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id X-_8N5-jAKk ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Good King Wenceslas [X-_8N5-jAKk].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "76b703bc014e"
+  },
+  {
+   "track": "Jesu, Joy of Man's Desiring",
+   "artist": "Eric Tingstad & Nancy Rumbel",
+   "album": "The Gift (Acoustic Offerings for the Holiday Season)",
+   "year": "1985",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id 88UwGq1oZQk ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Jesu, Joy Of Man's Desiring [88UwGq1oZQk].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e048e8c44b21"
+  },
+  {
+   "track": "Jingle Bells",
+   "artist": "Eric Tingstad & Nancy Rumbel",
+   "album": "The Gift (Acoustic Offerings for the Holiday Season)",
+   "year": "1985",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id 3bZBRb8qruM ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Jingle Bells [3bZBRb8qruM].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "449a1bdf2b9e"
+  },
+  {
+   "track": "O Come, O Come Emmanuel",
+   "artist": "Eric Tingstad & Nancy Rumbel",
+   "album": "The Gift (Acoustic Offerings for the Holiday Season)",
+   "year": "1985",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id AQsA-XCPR9E ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "O Come, O Come Emmanuel [AQsA-XCPR9E].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "424d90c63839"
+  },
+  {
+   "track": "It Came Upon a Midnight Clear",
+   "artist": "Eric Tingstad, Nancy Rumbel",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04. Eric Tingstad, Nancy Rumbel - It Came Upon a Midnight Clear.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "c5a143c760b5"
+  },
+  {
+   "track": "The Man from Ceasaria",
+   "artist": "Friedemann",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "05. Friedemann - The Man from Ceasaria.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "00371f30b7f5"
+  },
+  {
+   "track": "Fly With The Wings Of Love",
+   "artist": "Joe Sample",
+   "album": "Rainbow Seeker",
+   "year": "1978",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "05. Fly With The Wings Of Love.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "16b4769ebf15"
+  },
+  {
+   "track": "In All My Wildest Dreams",
+   "artist": "Joe Sample",
+   "album": "Rainbow Seeker",
+   "year": "1978",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02. In All My Wildest Dreams.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "7eeccc849939"
+  },
+  {
+   "track": "God Rest Ye Merry Gentleman",
+   "artist": "John Doan",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "09. John Doan - God Rest Ye Merry Gentleman.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "89f29ab27a38"
+  },
+  {
+   "track": "Away in a Manger",
+   "artist": "John Nilsen",
+   "album": "A Midnight Clear: Music of Christmas",
+   "year": "1991",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id rfdKSece4BA ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Away in a Manger [rfdKSece4BA].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2cfb2b4ac40c"
+  },
+  {
+   "track": "It Came Upon a Midnight Clear",
+   "artist": "John Nilsen",
+   "album": "A Midnight Clear: Music of Christmas",
+   "year": "1991",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id 42feNrbNtCw ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "It Came Upon a Midnight Clear [42feNrbNtCw].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "88f21244756e"
+  },
+  {
+   "track": "So You Say",
+   "artist": "John Scofield",
+   "album": "Blue Matter",
+   "year": "1986",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04. So You Say.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "cb92c1064289"
+  },
+  {
+   "track": "Time Marches On",
+   "artist": "John Scofield",
+   "album": "Blue Matter",
+   "year": "1986",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08. Time Marches On.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "c3dab5683011"
+  },
+  {
+   "track": "The Song of the Evergreen",
+   "artist": "Kostia",
+   "album": "Narada Christmas Collection Volume 2",
+   "year": "1992",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 - Kostia - The Song of the Evergreen.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "4bf5d75ad66f"
+  },
+  {
+   "track": "Patapan - Noel Nouvelet",
+   "artist": "Nancy Rumbel",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07. Nancy Rumbel - Patapan - Noel Nouvelet.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "ff1995efad14"
+  },
+  {
+   "track": "What Child is This",
+   "artist": "Peter Buffett",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03. Peter Buffett - What Child is This.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "660a0a94788b"
+  },
+  {
+   "track": "Sunset Over Broadway",
+   "artist": "Roy Buchanan",
+   "album": "Hot Wires",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04 Sunset Over Broadway.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "fc3f33614e80"
+  },
+  {
+   "track": "Against the Grain - Shadowfax, Bisharat, Charles",
+   "artist": "Shadowfax",
+   "album": "Folksongs for a Nuclear Village",
+   "year": "1990",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07 Against the Grain.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "973382844851"
+  },
+  {
+   "track": "Solar Wind - Shadowfax, Lewis, David [Shado",
+   "artist": "Shadowfax",
+   "album": "Folksongs for a Nuclear Village",
+   "year": "1990",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03 Solar Wind.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "6b8842d04b73"
+  },
+  {
+   "track": "Tsunami",
+   "artist": "Shadowfax",
+   "album": "Too Far To Whisper",
+   "year": "1986",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08. Tsunami.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "b662781aabf8"
+  },
+  {
+   "track": "Ukranian Carol",
+   "artist": "Spencer Brewer",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02. Spencer Brewer - Ukranian Carol.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "45f3afb6c504"
+  },
+  {
+   "track": "Coulda', Woulda', Shoulda'",
+   "artist": "The Crusaders",
+   "album": "Life in the Modern World",
+   "year": "1988",
+   "year_source": "web lookup (verify)",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "Ripped from YouTube video id ejhqOdrQ6v0 ('Topic' auto-channel); artist from YouTube channel, album/year from web lookup - confirm",
+   "included_in_repo": false,
+   "pi_files": [
+    "Coulda', Woulda', Shoulda' [ejhqOdrQ6v0].mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "dae500675ae0"
+  },
+  {
+   "track": "Morning Love",
+   "artist": "The Gadd Gang",
+   "album": "The Gadd Gang",
+   "year": "1986",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04 Morning Love.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "a218325cd186"
+  },
+  {
+   "track": "Watching the River Flow",
+   "artist": "The Gadd Gang",
+   "album": "The Gadd Gang",
+   "year": "1986",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01 Watching the River Flow.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "7d9dd3d0cbe2"
+  },
+  {
+   "track": "Way Back Home",
+   "artist": "The Gadd Gang",
+   "album": "The Gadd Gang",
+   "year": "1986",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03 Way Back Home.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2bbc7af9d941"
+  },
+  {
+   "track": "Chester & Bruce",
+   "artist": "Tom Scott",
+   "album": "Them Changes",
+   "year": "1990",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03 - Chester & Bruce.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "0ec6d48ab7cd"
+  },
+  {
+   "track": "Jungle Funk",
+   "artist": "Tom Scott",
+   "album": "Streamlines",
+   "year": "1987",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02 - Jungle Funk.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "6b791ad7e01e"
+  },
+  {
+   "track": "Serpentine Fire",
+   "artist": "Tom Scott",
+   "album": "Them Changes",
+   "year": "1990",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07 - Serpentine Fire.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "59f41186dc92"
+  },
+  {
+   "track": "Too Hot",
+   "artist": "Tom Scott",
+   "album": "Them Changes",
+   "year": "1990",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 - Too Hot.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "7bda6c3b3261"
+  },
+  {
+   "track": "A Little Jazz",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "13 A Little Jazz.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "367a6d29e2f6"
+  },
+  {
+   "track": "A New Day",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08 A New Day.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e43921b2b3c7"
+  },
+  {
+   "track": "Beach Frolic",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02 Beach Frolic.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "42e6a2968fc9"
+  },
+  {
+   "track": "Brighter Days",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08 Brighter Days.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "00bdf97990c9"
+  },
+  {
+   "track": "Care Free",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "13 Care Free.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "720b3d0f7db0"
+  },
+  {
+   "track": "Do You Believe?",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "10 Do You Believe.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e965151f6fd8"
+  },
+  {
+   "track": "Easy Times",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "05 Easy Times.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "70c6daeff831"
+  },
+  {
+   "track": "Evening",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 Evening.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "645b937745bd"
+  },
+  {
+   "track": "Fair Weather",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01 Fair Weather.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "28f76c74f945"
+  },
+  {
+   "track": "Going Home",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07 Going Home.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "f5f12e3afc64"
+  },
+  {
+   "track": "Good Ole Days",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "02 Good Ole Days.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "881e13251b78"
+  },
+  {
+   "track": "Good Times",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "12 Good Times.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "db81c490437d"
+  },
+  {
+   "track": "Jamaican Jam",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "11 Jamaican Jam.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "34407a745f81"
+  },
+  {
+   "track": "Jumpin'",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03 Jumpin_.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "ef6d0ab50419"
+  },
+  {
+   "track": "Late Nite Cafe",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "11 Late Nite Cafe.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "455e59ea1615"
+  },
+  {
+   "track": "Lazy Days",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "01 Lazy Days.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "eb913bc31b53"
+  },
+  {
+   "track": "Life",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04 Life.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "da331a7ed2e3"
+  },
+  {
+   "track": "Memories Of The Past",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "10 Memories Of The Past.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2f8063384b52"
+  },
+  {
+   "track": "Midnight Cruise",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "05 Midnight Cruise.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "8500c08db5fd"
+  },
+  {
+   "track": "Rainy Days",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "04 Rainy Days.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "6c6b2383d41a"
+  },
+  {
+   "track": "Reflections In Time",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "09 Reflections In Time.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "a7e75d506cbd"
+  },
+  {
+   "track": "Smooth Sailing",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "07 Smooth Sailing.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "f88086a2b8ba"
+  },
+  {
+   "track": "The End Of The Journey",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "12 The End Of The Journey.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "b41ad2359e2c"
+  },
+  {
+   "track": "The Setting Sun",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "09 The Setting Sun.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "773696a72b19"
+  },
+  {
+   "track": "Tropical Breeze",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "06 Tropical Breeze.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e8a92b611554"
+  },
+  {
+   "track": "Winter Tundra",
+   "artist": "Trammell Starks",
+   "album": "Music For Local Forecast",
+   "year": "1996",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "03 Winter Tundra.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2a7a615a9290"
+  },
+  {
+   "track": "Return of the Magi",
+   "artist": "William Ellwood",
+   "album": "Narada Christmas Collection",
+   "year": "1988",
+   "year_source": "id3",
+   "category": "licensed_commercial",
+   "license": "All rights reserved (commercial recording); manifest entry only",
+   "source_url": "",
+   "source_note": "",
+   "included_in_repo": false,
+   "pi_files": [
+    "08. William Ellwood - Return of the Magi.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2c04ac7caa59"
+  },
+  {
+   "track": "Closer To Jazz",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/CloserToJazz.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Closer To Jazz.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "dd72e6a31101"
+  },
+  {
+   "track": "Code Blue",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/CodeBlue.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Code Blue.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "46a5dea57577"
+  },
+  {
+   "track": "Cop A Feel",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/CopAFeel.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Cop A Feel.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "eb50883d1de3"
+  },
+  {
+   "track": "Dat Groove",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "2013",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/DatGroove.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Dat Groove (Full Track).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "0ca1a3595b41"
+  },
+  {
+   "track": "Sideways Samba",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/SidewaysSamba.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Sideways Samba.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "172279c00e0e"
+  },
+  {
+   "track": "Smooth Sailing",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "2011",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/SmoothSailing.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Smooth Sailing (Full Track).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "96f4f8c3bf79"
+  },
+  {
+   "track": "Standard Jazz Bars",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "2015",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/StandardJazzBars.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Standard Jazz Bars.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "c0a810e85819"
+  },
+  {
+   "track": "Summer Sidewalk",
+   "artist": "Jason Shaw (Audionautix)",
+   "album": "(Audionautix library)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://audionautix.com/Music/SummerSidewalk.mp3",
+   "source_note": "audionautix.com direct MP3 (HTTP 200 audio/mpeg verified 2026-12-13). Credit: Jason Shaw (audionautix.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Summer Sidewalk.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "e8222c6eda13"
+  },
+  {
+   "track": "Airport Lounge",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2011",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airport%20Lounge.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Airport Lounge.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "50237d5ab83b"
+  },
+  {
+   "track": "Awesome Call",
+   "artist": "Kevin MacLeod",
+   "album": "Jazz",
+   "year": "2006",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Awesome%20Call.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Awesome Call.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "484b83a09771"
+  },
+  {
+   "track": "Backbay Lounge",
+   "artist": "Kevin MacLeod",
+   "album": "Teh Jazzes",
+   "year": "2017",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Backbay%20Lounge.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Backbay Lounge.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "97d6c567bd5b"
+  },
+  {
+   "track": "Bossa Antigua",
+   "artist": "Kevin MacLeod",
+   "album": "Teh Jazzes",
+   "year": "2017",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bossa%20Antigua.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Bossa Antigua.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "71ddcea537f6"
+  },
+  {
+   "track": "Clean Soul",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2013",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Clean Soul.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "b9bbe610c24f"
+  },
+  {
+   "track": "Cool Vibes",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2011",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cool%20Vibes.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Cool Vibes.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "dcf2aa3db4aa"
+  },
+  {
+   "track": "Daybreak",
+   "artist": "Kevin MacLeod",
+   "album": "Disco and Lounge",
+   "year": "2005",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Daybreak.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Daybreak.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "e14daec783f5"
+  },
+  {
+   "track": "Flutey Funk",
+   "artist": "Kevin MacLeod",
+   "album": "Funk and Blues",
+   "year": "2008",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Flutey%20Funk.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Flutey Funk.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "c24323c48911"
+  },
+  {
+   "track": "Funkorama",
+   "artist": "Kevin MacLeod",
+   "album": "Funk and Blues",
+   "year": "2008",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Funkorama.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "1861d9c36a93"
+  },
+  {
+   "track": "Funky Chunk",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2015",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funky%20Chunk.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Funky Chunk.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "46bdd310ec9b"
+  },
+  {
+   "track": "Groove Grove",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Groove%20Grove.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Groove Grove.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "698e9faff39f"
+  },
+  {
+   "track": "Hep Cats",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty-Free",
+   "year": "2015",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hep%20Cats.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Hep Cats.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "1ba4395a334c"
+  },
+  {
+   "track": "Intractable",
+   "artist": "Kevin MacLeod",
+   "album": "Jazz",
+   "year": "2006",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Intractable.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Intractable.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "5cc0c089bd12"
+  },
+  {
+   "track": "Jazz Brunch",
+   "artist": "Kevin MacLeod",
+   "album": "Teh Jazzes",
+   "year": "2017",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jazz%20Brunch.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Jazz Brunch.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "a20c1f563708"
+  },
+  {
+   "track": "Just As Soon",
+   "artist": "Kevin MacLeod",
+   "album": "Jazz",
+   "year": "2005",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Just%20As%20Soon.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Just As Soon.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "c9d4da038654"
+  },
+  {
+   "track": "Kool Kats",
+   "artist": "Kevin MacLeod",
+   "album": "Disco and Lounge",
+   "year": "2009",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Kool%20Kats.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Kool Kats.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "ccc6efecb665"
+  },
+  {
+   "track": "Late Night Radio",
+   "artist": "Kevin MacLeod",
+   "album": "Now That's Now!",
+   "year": "2021",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Late%20Night%20Radio.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Late Night Radio.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "587ba3d7b549"
+  },
+  {
+   "track": "Light Thought var 1",
+   "artist": "Kevin MacLeod",
+   "album": "(untagged)",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Light%20Thought%20var%201.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Light Thought var 1.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "8e158723a208"
+  },
+  {
+   "track": "Lobby Time",
+   "artist": "Kevin MacLeod",
+   "album": "(untagged)",
+   "year": "2016",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lobby%20Time.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Lobby Time.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "5dad599f7c59"
+  },
+  {
+   "track": "Local Forecast",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2013",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Local Forecast.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "6ccf087443e1"
+  },
+  {
+   "track": "Local Forecast - Slower",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2013",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Slower.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Local Forecast - Slower.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "4ae0b65f691b"
+  },
+  {
+   "track": "Mining by Moonlight",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mining%20by%20Moonlight.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Mining by Moonlight.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "85b46e23c2b4"
+  },
+  {
+   "track": "Modern Jazz Samba",
+   "artist": "Kevin MacLeod",
+   "album": "Latin Sounds",
+   "year": "2004",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Modern%20Jazz%20Samba.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Modern Jazz Samba.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "ccd1b54939bb"
+  },
+  {
+   "track": "Numinous Shine",
+   "artist": "Kevin MacLeod",
+   "album": "Serenity",
+   "year": "2007",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Numinous%20Shine.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Numinous Shine.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "d7dfb2aa5c9c"
+  },
+  {
+   "track": "On Hold for You",
+   "artist": "Kevin MacLeod",
+   "album": "(untagged)",
+   "year": "2020",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20Hold%20for%20You.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "On Hold for You.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "83a6ba936fe9"
+  },
+  {
+   "track": "Past Sadness",
+   "artist": "Kevin MacLeod",
+   "album": "(untagged)",
+   "year": "2019",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Past%20Sadness.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Past Sadness.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "29b2a0f18425"
+  },
+  {
+   "track": "Pleasant Porridge",
+   "artist": "Kevin MacLeod",
+   "album": "Now That's Now!",
+   "year": "2021",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pleasant%20Porridge.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Pleasant Porridge.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "4b4184456d98"
+  },
+  {
+   "track": "Sidewalk Shade - slower",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sidewalk%20Shade%20-%20slower.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Sidewalk Shade - slower.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "dcdbe2b2c65f"
+  },
+  {
+   "track": "Smooth Lovin",
+   "artist": "Kevin MacLeod",
+   "album": "Teh Jazzes",
+   "year": "2017",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Smooth%20Lovin.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Smooth Lovin.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "2002b204e211"
+  },
+  {
+   "track": "Soporific",
+   "artist": "Kevin MacLeod",
+   "album": "Disco and Lounge",
+   "year": "2009",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Soporific.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Soporific.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "f4e93b896b93"
+  },
+  {
+   "track": "Space 1990-B",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%201990-B.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Space 1990-B.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "8ee57a1b8f84"
+  },
+  {
+   "track": "Suave Standpipe",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty-Free",
+   "year": "2015",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Suave%20Standpipe.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Suave Standpipe.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "8b93fc37450c"
+  },
+  {
+   "track": "Summer Day",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Summer%20Day.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Summer Day.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "7acdea7f63f6"
+  },
+  {
+   "track": "Ultralounge",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty-Free",
+   "year": "2015",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ultralounge.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Ultralounge.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "e55d4d15558e"
+  },
+  {
+   "track": "Wallpaper",
+   "artist": "Kevin MacLeod",
+   "album": "Royalty Free",
+   "year": "2011",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3",
+   "source_note": "incompetech.com direct MP3 (HTTP 200 verified 2026-12-13). Credit: Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "included_in_repo": false,
+   "pi_files": [
+    "Wallpaper.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "104c6f2776d8"
+  },
+  {
+   "track": "A Cloudy Morning (Jazz)",
+   "artist": "Matthew Pablo",
+   "album": "(single)",
+   "year": "2012",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 3.0",
+   "source_url": "https://opengameart.org/content/a-cloudy-morning-jazz",
+   "source_note": "OpenGameArt page; license confirmed by page fetch 2026-12-13; credit Matthew Pablo (www.matthewpablo.com)",
+   "included_in_repo": false,
+   "pi_files": [
+    "A Cloudy Morning (Jazz).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "aa41a971e5ea"
+  },
+  {
+   "track": "Bells on the Breeze",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Bells%20on%20the%20Breeze.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Bells on the Breeze\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Bells on the Breeze.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "bfa2053cb004"
+  },
+  {
+   "track": "Breezy Raindrops",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Breezy%20Raindrops.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Breezy Raindrops\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Breezy Raindrops.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "7f26f503a7d8"
+  },
+  {
+   "track": "Deck the Halls (Overnight Outlook)",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Deck%20the%20Halls%20(Overnight%20Outlook).mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Deck the Halls (Overnight Outlook)\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Deck the Halls (Overnight Outlook).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "d453e714ebdd"
+  },
+  {
+   "track": "Deck the Halls with Fresh Powder",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Deck%20the%20Halls%20with%20Fresh%20Powder.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Deck the Halls with Fresh Powder\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Deck the Halls with Fresh Powder.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "68076261793c"
+  },
+  {
+   "track": "First Frost",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/First%20Frost.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"First Frost\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "First Frost.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-deprecation-candidate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "ad55d484abdc"
+  },
+  {
+   "track": "Graupel",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Graupel.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Graupel\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Graupel.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "85a76d39ff89"
+  },
+  {
+   "track": "Jingle Jive Jet Stream",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Jingle%20Jive%20Jet%20Stream.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Jingle Jive Jet Stream\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Jingle Jive Jet Stream.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-deprecation-candidate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "19cb1c23e249"
+  },
+  {
+   "track": "Jolly Bells in a Snow Squall",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Jolly%20Bells%20in%20a%20Snow%20Squall.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Jolly Bells in a Snow Squall\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Jolly Bells in a Snow Squall.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-deprecation-candidate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "b4886ed3b420"
+  },
+  {
+   "track": "Light Flurries, Bright Spirits",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Light%20Flurries%2C%20Bright%20Spirits.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Light Flurries, Bright Spirits\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Light Flurries, Bright Spirits.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-second-rate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "2a580f8a05b4"
+  },
+  {
+   "track": "Melting Icicles",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Melting%20Icicles.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Melting Icicles\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Melting Icicles.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "93d030e8c09a"
+  },
+  {
+   "track": "Meteor Shower",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Meteor%20Shower.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Meteor Shower\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Meteor Shower.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "196cfc190f0c"
+  },
+  {
+   "track": "Morning Fog",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Morning%20Fog.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Morning Fog\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Morning Fog.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "57841ad69725"
+  },
+  {
+   "track": "Nacreous Clouds",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Nacreous%20Clouds.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Nacreous Clouds\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Nacreous Clouds.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "e0caba877a25"
+  },
+  {
+   "track": "Opalescent Haze",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Opalescent%20Haze.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Opalescent Haze\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Opalescent Haze.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "8a4b3ab17c39"
+  },
+  {
+   "track": "Rolling Clouds",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Rolling%20Clouds.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Rolling Clouds\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Rolling Clouds (Latest Observations).mp3",
+    "Rolling Clouds.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "97a3c31b4d1c"
+  },
+  {
+   "track": "September Drizzle",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/September%20Drizzle.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"September Drizzle\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "September Drizzle.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "ee8a4b273f95"
+  },
+  {
+   "track": "Serenade for a Cold Front",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Serenade%20for%20a%20Cold%20Front.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Serenade for a Cold Front\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Serenade for a Cold Front.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-deprecation-candidate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "26956bf7a318"
+  },
+  {
+   "track": "Silent Night, Calm Winds",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Silent%20Night%2C%20Calm%20Winds.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Silent Night, Calm Winds\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Silent Night, Calm Winds.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "e5cc6711c25d"
+  },
+  {
+   "track": "Sleet and Shuffle",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Sleet%20and%20Shuffle.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Sleet and Shuffle\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Sleet and Shuffle.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "b872d2d1d20d"
+  },
+  {
+   "track": "Sunny Afternoon",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Sunny%20Afternoon.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Sunny Afternoon\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Sunny Afternoon.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "f02f507702d5"
+  },
+  {
+   "track": "Sunshine on the Street",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Sunshine%20on%20the%20Street.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Sunshine on the Street\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Sunshine on the Street.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "f6cde3fc5a4e"
+  },
+  {
+   "track": "Three Ships in Freezing Fog",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Three%20Ships%20in%20Freezing%20Fog.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Three Ships in Freezing Fog\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Three Ships in Freezing Fog.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "holiday-deprecation-candidate",
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "969b963a5834"
+  },
+  {
+   "track": "Waltz of the Falling Snow",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Holiday Travel Forecast",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Holiday%20Travel%20Forecast/Waltz%20of%20the%20Falling%20Snow.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Waltz of the Falling Snow\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Waltz of the Falling Snow.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-holiday"
+   ],
+   "tiers": [
+    "in playlist-holiday"
+   ],
+   "pi_file_sha1_prefix": "8357fd8fd2cf"
+  },
+  {
+   "track": "Waning Crescent",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Waning%20Crescent.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Waning Crescent\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Waning Crescent.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "f913a3c021a9"
+  },
+  {
+   "track": "Warm Front",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Latest Observations",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "cc_by",
+   "license": "CC BY 4.0 (per ws4kp-music LICENSE.md)",
+   "source_url": "https://github.com/netbymatt/ws4kp-music/blob/881b937a5d0c37d060fcf01eacc5325a40f9bdb6/Latest%20Observations/Warm%20Front.mp3",
+   "source_note": "Pinned to ws4kp-music commit 881b937 (file existence verified via GitHub API). Credit: \"Music: \\\"Warm Front\\\" from ws4kp-music by netbymatt (https://github.com/netbymatt/ws4kp-music), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+   "included_in_repo": false,
+   "pi_files": [
+    "Warm Front.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "permanent-rotation",
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "3b5b05c20afc"
+  },
+  {
+   "track": "Slow Stride",
+   "artist": "isaiah658",
+   "album": "(single)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc0",
+   "license": "CC0 1.0",
+   "source_url": "https://opengameart.org/content/slow-stride",
+   "source_note": "OpenGameArt page; license confirmed by page fetch 2026-12-13; credit optional",
+   "included_in_repo": false,
+   "pi_files": [
+    "Slow Stride.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "3e53f4119074"
+  },
+  {
+   "track": "(Basically not) Fusion Jazz",
+   "artist": "Spring (Spring Spring)",
+   "album": "(single)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc0",
+   "license": "CC0 1.0",
+   "source_url": "https://opengameart.org/content/basically-not-fusion-jazz",
+   "source_note": "OpenGameArt page; license confirmed by page fetch 2026-12-13; credit optional",
+   "included_in_repo": false,
+   "pi_files": [
+    "(Basically not) Fusion Jazz.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "9097c4f0481b"
+  },
+  {
+   "track": "Midnight Cruiser",
+   "artist": "Zane Little Music",
+   "album": "(single)",
+   "year": "unknown",
+   "year_source": "not tagged",
+   "category": "cc0",
+   "license": "CC0 1.0",
+   "source_url": "https://opengameart.org/content/midnight-cruiser",
+   "source_note": "OpenGameArt page; license confirmed by page fetch 2026-12-13; credit optional",
+   "included_in_repo": false,
+   "pi_files": [
+    "Midnight Cruiser.mp3"
+   ],
+   "pi_locations": [
+    "deprecated"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "bd673fd8f22d"
+  },
+  {
+   "track": "Catch the Sun",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Current Conditions",
+   "year": "2025",
+   "year_source": "ws4kp-music README",
+   "category": "restricted_noncommercial",
+   "license": "Owned by Suno, non-commercial use only (ws4kp-music LICENSE.md); NOT CC BY",
+   "source_url": "",
+   "source_note": "Also bundled upstream in netbymatt/ws4kp server/music/default. Never use on monetized streams; LAN-only here. Not redistributed.",
+   "included_in_repo": false,
+   "pi_files": [
+    "Catch the Sun.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "upstream-default-bundle"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "d353e38069cf"
+  },
+  {
+   "track": "Crisp day",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Current Conditions",
+   "year": "2025",
+   "year_source": "ws4kp-music README",
+   "category": "restricted_noncommercial",
+   "license": "Owned by Suno, non-commercial use only (ws4kp-music LICENSE.md); NOT CC BY",
+   "source_url": "",
+   "source_note": "Also bundled upstream in netbymatt/ws4kp server/music/default. Never use on monetized streams; LAN-only here. Not redistributed.",
+   "included_in_repo": false,
+   "pi_files": [
+    "Crisp day.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "upstream-default-bundle"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "d42f95d53cfd"
+  },
+  {
+   "track": "Rolling Clouds",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Current Conditions",
+   "year": "2025",
+   "year_source": "ws4kp-music README",
+   "category": "restricted_noncommercial",
+   "license": "Owned by Suno, non-commercial use only (ws4kp-music LICENSE.md); NOT CC BY",
+   "source_url": "",
+   "source_note": "Also bundled upstream in netbymatt/ws4kp server/music/default. Never use on monetized streams; LAN-only here. Not redistributed.",
+   "included_in_repo": false,
+   "pi_files": [
+    "Rolling Clouds.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "upstream-default-bundle"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "1a20ab0ae8fd"
+  },
+  {
+   "track": "Strong Breeze",
+   "artist": "ws4kp-music (netbymatt), Suno-generated",
+   "album": "Current Conditions",
+   "year": "2025",
+   "year_source": "ws4kp-music README",
+   "category": "restricted_noncommercial",
+   "license": "Owned by Suno, non-commercial use only (ws4kp-music LICENSE.md); NOT CC BY",
+   "source_url": "",
+   "source_note": "Also bundled upstream in netbymatt/ws4kp server/music/default. Never use on monetized streams; LAN-only here. Not redistributed.",
+   "included_in_repo": false,
+   "pi_files": [
+    "Strong Breeze.mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "upstream-default-bundle"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "024901b8fff6"
+  },
+  {
+   "track": "9 Puntos (WeatherStar Smooth Jazz)",
+   "artist": "Francisco Canaro (WeatherStar Arrangement)",
+   "album": "WeatherStar Originals",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "custom_generated",
+   "license": "Custom arrangement made by Matt for this stream; underlying composition: Francisco Canaro (composer; public domain)",
+   "source_url": "",
+   "source_note": "Custom-generated; NOT included in the repo and not downloadable. Recreate or substitute your own.",
+   "included_in_repo": false,
+   "pi_files": [
+    "9 Puntos (WeatherStar Smooth Jazz).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared"
+   ],
+   "tiers": [],
+   "pi_file_sha1_prefix": "314d878ff447"
+  },
+  {
+   "track": "9 de Julio (WeatherStar Smooth Jazz)",
+   "artist": "José Luis Padula (WeatherStar Arrangement)",
+   "album": "WeatherStar Originals",
+   "year": "2026",
+   "year_source": "id3",
+   "category": "custom_generated",
+   "license": "Custom arrangement made by Matt for this stream; underlying composition: José Luis Padula (composer, 1918; public domain)",
+   "source_url": "",
+   "source_note": "Custom-generated; NOT included in the repo and not downloadable. Recreate or substitute your own.",
+   "included_in_repo": false,
+   "pi_files": [
+    "9 de Julio (WeatherStar Smooth Jazz).mp3"
+   ],
+   "pi_locations": [
+    "lan-shared",
+    "broadcast-normal"
+   ],
+   "tiers": [
+    "in playlist-normal"
+   ],
+   "pi_file_sha1_prefix": "8f2a573bf2b1"
+  }
+ ]
+}

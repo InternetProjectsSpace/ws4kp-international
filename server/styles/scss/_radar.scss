@@ -101,7 +101,50 @@
 	}
 }
 
-#map { height: 367px; z-index: 10;}
+#map, #sat-map { height: 367px; z-index: 10;}
+
+#satellite-html.weather-display {
+	background-image: url('../images/BackGround4_1.png');
+
+	.header {
+		height: 83px;
+
+		.title.dual {
+			color: white;
+			font-family: 'Arial', sans-serif;
+			font-weight: bold;
+			font-size: 28pt;
+			left: 155px;
+
+			.top { top: -4px; }
+			.bottom { top: 31px; }
+		}
+
+		.right {
+			position: absolute;
+			right: 0px;
+			width: 360px;
+			margin-top: 2px;
+			font-family: 'Star4000';
+			font-size: 18pt;
+			font-weight: bold;
+			@include u.text-shadow();
+			text-align: center;
+		}
+
+		.sat-header {
+			margin-top: 8px;
+		}
+
+		.time {
+			position: relative;
+			font-weight: normal;
+			top: -6px;
+			font-family: 'Star4000 Small';
+			font-size: 24pt;
+		}
+	}
+}
 
 .weather-display .main .radar {
 	overflow: hidden;

@@ -10,14 +10,20 @@ import { getConditionText } from './utils/weather.mjs';
 import { loadData } from '../index.mjs';
 
 import ConversionHelpers from './utils/conversionHelpers.mjs';
+import settings from './settings.mjs';
+import { t, formatHourLabel } from './i18n/index.mjs';
+
+// One tick is one 30 fps frame at the default speed (baseDelay * 1.0 = 1000/30).
+// The list then moves hourlyPxPerTick screen pixels per frame, from a requestAnimationFrame
+// clock, so a scaled kiosk does not alternate 1 px and 2 px steps.
 
 class Hourly extends WeatherDisplay {
 	constructor(navId, elemId, defaultActive) {
 		// special height and width for scrolling
 		super(navId, elemId, 'Hourly Forecast', defaultActive);
 
-		// set up the timing
-		this.timing.baseDelay = 20;
+		// set up the timing. 1000/30 ms * speed 1.0 is one tick per 30 fps frame.
+		this.timing.baseDelay = 1000 / 30;
 		// 24 hours = 6 pages
 		const pages = 4; // first page is already displayed, last page doesn't happen
 		const timingStep = 75 * 4;
@@ -56,8 +62,7 @@ class Hourly extends WeatherDisplay {
 
 			// hour
 			const hour = startingHour.plus({ hours: index });
-			const formattedHour = hour.toLocaleString({ weekday: 'short', hour: 'numeric' });
-			fillValues.hour = formattedHour;
+			fillValues.hour = formatHourLabel(hour);
 
 			// temperatures, convert to strings with no decimal
 			const temperature = Math.round(ConversionHelpers.convertTemperatureUnits(data.temperature)).toString().padStart(3);
@@ -68,7 +73,7 @@ class Hourly extends WeatherDisplay {
 			if (temperature !== feelsLike) fillValues.like = feelsLike;
 
 			// wind
-			let wind = 'Calm';
+			let wind = t('Calm');
 			if (data.windSpeed > 0) {
 				const windSpeed = Math.round(ConversionHelpers.convertWindUnits(data.windSpeed)).toString();
 				const windDirection = directionToNSEW(data.windDirection);
@@ -83,6 +88,20 @@ class Hourly extends WeatherDisplay {
 		});
 
 		list.append(...lines);
+
+		// Lengthen the scroll so the list reaches the bottom. A fixed delay stopped a few rows short.
+		// Counts: 150 lead-in, then one count per screen pixel of travel, then a 150-count hold.
+		const rowCount = list.querySelectorAll('.hourly-row').length;
+		const listHeight = Math.max(list.offsetHeight, rowCount * 72 + 10);
+		const maxOffset = Math.max(0, listHeight - 289);
+		const px = pxPerTick();
+		const neededTotal = 150 + Math.ceil((maxOffset * screenScale()) / px) + 150;
+		const delays = this.timing.delay;
+		const total = delays.reduce((sum, value) => sum + value, 0);
+		if (neededTotal > total) {
+			delays[delays.length - 2] += neededTotal - total;
+			this.calcNavTiming();
+		}
 	}
 
 	drawCanvas() {
@@ -101,16 +120,43 @@ class Hourly extends WeatherDisplay {
 		this.baseCountChange(this.navBaseCount);
 	}
 
-	// base count change callback
+	pxApply() {
+		const lines = this.elem.querySelector('.hourly-lines');
+		if (!lines) return;
+		const scale = screenScale();
+		const msPerTick = this.timing.baseDelay * settings.speed.value;
+		const ticks = (performance.now() - this.pxAnchor) / msPerTick;
+		const maxScreen = Math.max(0, Math.floor((lines.offsetHeight - 289) * scale));
+		const pos = Math.max(0, Math.min(maxScreen, Math.floor((ticks - 150) * pxPerTick())));
+		if (pos !== this.pxLast || scale !== this.pxScaleLast) {
+			lines.style.willChange = 'transform';
+			lines.style.transform = `translate3d(0,${-pos / scale}px,0)`;
+			this.pxLast = pos;
+			this.pxScaleLast = scale;
+		}
+	}
+
+	// The navigation count only (re)syncs the time base. Frames come from requestAnimationFrame.
 	baseCountChange(count) {
-		// calculate scroll offset and don't go past end
-		let offsetY = Math.min(this.elem.querySelector('.hourly-lines').offsetHeight - 289, (count - 150));
-
-		// don't let offset go negative
-		if (offsetY < 0) offsetY = 0;
-
-		// copy the scrolled portion of the canvas
-		this.elem.querySelector('.main').scrollTo(0, offsetY);
+		const msPerTick = this.timing.baseDelay * settings.speed.value;
+		if (this.pxAnchor === undefined || count < (this.pxLastCount ?? 0) || count <= 1) {
+			this.pxAnchor = performance.now() - count * msPerTick;
+		}
+		this.pxLastCount = count;
+		const main = this.elem.querySelector('.main');
+		if (main) main.scrollTop = 0;
+		this.pxApply();
+		if (!this.pxRaf) {
+			const step = () => {
+				if (!this.active) {
+					this.pxRaf = 0;
+					return;
+				}
+				this.pxApply();
+				this.pxRaf = requestAnimationFrame(step);
+			};
+			this.pxRaf = requestAnimationFrame(step);
+		}
 	}
 
 	// make data available outside this class
@@ -172,6 +218,18 @@ const parseForecast = (data) => {
 
 	// eslint-disable-next-line consistent-return
 	return iterableHourlyData;
+};
+
+// Page scale from the kiosk resize (#container { transform: scale(n) }).
+const screenScale = () => {
+	const transform = document.querySelector('#container')?.style.transform || '';
+	const match = transform.match(/scale\(([\d.]+)\)/);
+	return match ? parseFloat(match[1]) : 1;
+};
+
+const pxPerTick = () => {
+	const value = Number(settings.hourlyPxPerTick?.value);
+	return value === 2 ? 2 : 1;
 };
 
 // register display

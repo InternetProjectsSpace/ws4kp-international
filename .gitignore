@@ -1,4 +1,14 @@
 node_modules
+__pycache__/
+*.pyc
 **/debug.log
 server/scripts/custom.js
 .DS_Store
+# Generated locally by font-build/build_v2.py. Do not commit; see the font license note in the README.
+server/fonts/*-v2.ttf
+server/fonts/*-v2.woff
+server/fonts/*-v2.woff2
+# Frames written by satellite/goes-ssa-fetch.py
+server/scripts/goes-ssa/
+# Natural Earth download cache and generated basemap previews
+satellite/.cache/
